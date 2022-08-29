@@ -27,3 +27,34 @@ Below a list of what we plan on doing with this capstone:
 
 
 ***
+### Velociraptor 
+**Definition**
+
+Velociraptor is an advanced digital forensics and incident response software. Velociraptor allows someone to monitor a remote host and query information from the Operating System.
+
+**Overview**
+
+Velociraptor is a very powerful tool that can be used by DFIR or SOC to manage client endpoints, pull suspicious files, look for or be alerted to malicious activity, and conduct forensic investigations. Velociraptor utilizes its own custom query language called Velociraptor Query Language (VQL) to query an OS to locate information. Blaise has used Velociraptor extensively for Duane Dunston's System Security class as well as testing it as a new Managed Service asset for the Leahy Center.  With it being a non-industry standard, open-source software with many promising features, it would be interesting to strain its upper limits.
+
+**Description**
+
+The capstone would test Velociraptor's many different features, finds its limitations, and contrast to the industry standard equivalent.
+
+Velociraptor Features:
+* VQL Hunting
+* Remote Shell
+* Virtual Filesystem of remote host
+  * This includes being able to edit the registry
+* Event Monitoring
+* Client Quarantining
+* Host Resource Monitoring 
+
+Potential Scope:
+* Activity Alerting
+  * The Velociraptor Query Language can look for certain activity and send out a server alert 
+  * These alerts can be easily ingested to an Elastic or Splunk stack
+* Incident Response
+  * Use Velociraptor to respond to client machine being attacked
+  * Use Velociraptor to conduct after-the-fact investigations of host affected by malware or ransomware
+
+
