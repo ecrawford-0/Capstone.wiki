@@ -1,5 +1,6 @@
 Below are two ideas for the capstone project:
 
+*** 
 ### Near Field Communication
 **Definition**
 
@@ -22,3 +23,6 @@ Below a list of what we plan on doing with this capstone:
   * Perform Tests 
     * Test range of tap-to-pay device. Can it be intercepted? 
 * Brainstorm ways of how to strengthen NFC Security 
+
+
+***
