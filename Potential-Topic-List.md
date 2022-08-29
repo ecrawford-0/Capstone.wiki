@@ -1,0 +1,1 @@
+Below are two ideas for the capstone project:
