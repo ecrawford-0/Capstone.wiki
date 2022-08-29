@@ -47,7 +47,7 @@ Velociraptor Features:
   * This includes being able to edit the registry
 * Event Monitoring
 * Client Quarantining
-* Host Resource Monitoring 
+* Client Resource Monitoring 
 
 Potential Scope:
 * Activity Alerting
