@@ -19,4 +19,6 @@ Below a list of what we plan on doing with this capstone:
   * Blaise's wallet is RFID protected, what does this protection look like? Is some data still sent or is all data blocked? IS the data scrambled?
   * Are all RFID protected products created equal? 
 * Research Tap-to-Pay, is it more secure than a swipe or an insert?
-* Strengthen NFC Security 
+  * Perform Tests 
+    * Test range of tap-to-pay device. Can it be intercepted? 
+* Brainstorm ways of how to strengthen NFC Security 
