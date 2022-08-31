@@ -1,1 +1,4 @@
-Welcome to the Capstone wiki!
+Welcome to the Capstone wiki! This is where all documentation for our capstone project will reside:
+
+
+- [[Potential Topic List]]
