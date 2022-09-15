@@ -1,0 +1,1 @@
+Below are references relevant to near field communication
