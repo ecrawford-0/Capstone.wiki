@@ -1,7 +1,11 @@
 Below are references relevant to near field communication
 
 | #  | Citation |
-|--- | -------- | 
+| --- | --- |
+| 1 | Akter, Sajeda, et al. “Man-in-the-Middle Attack on Contactless Payment over NFC Communications: Design, Implementation, Experiments and Detection.” IEEE Transactions on Dependable and Secure Computing, vol. 18, no. 6, Nov. 2021, pp. 3012–23. DOI.org (Crossref), https://doi.org/10.1109/TDSC.2020.3030213. | 
+| 2 | Gurulian, Iakovos, et al. “On the Effectiveness of Ambient Sensing for Detecting NFC Relay Attacks.” 2017 IEEE Trustcom/BigDataSE/ICESS, IEEE, 2017, pp. 41–49. DOI.org (Crossref), https://doi.org/10.1109/Trustcom/BigDataSE/ICESS.2017.218. |
+| 3 | Ortiz-Yepes, Diego A. “A Review of Technical Approaches to Realizing Near-Field Communication Mobile Payments.” IEEE Security & Privacy, vol. 14, no. 4, July 2016, pp. 54–62. DOI.org (Crossref), https://doi.org/10.1109/MSP.2016.75. |
+
 
 
 ---
