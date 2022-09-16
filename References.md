@@ -21,3 +21,7 @@ https://www-computer-org.cobalt.champlain.edu/csdl/magazine/sp/2016/04/msp201604
 https://www-computer-org.cobalt.champlain.edu/csdl/journal/tq/2021/06/09220841/1nRLYshKLUk
 
 https://www-computer-org.cobalt.champlain.edu/csdl/proceedings-article/trustcom-bigdatase-icess/2017/08029421/17D45WXIkAv
+
+https://learning-oreilly-com.cobalt.champlain.edu/library/view/near-field-communications/9781420088151/
+
+https://learning-oreilly-com.cobalt.champlain.edu/library/view/advanced-chipless-rfid/9781119227311/
