@@ -25,3 +25,6 @@ https://www-computer-org.cobalt.champlain.edu/csdl/proceedings-article/trustcom-
 https://learning-oreilly-com.cobalt.champlain.edu/library/view/near-field-communications/9781420088151/
 
 https://learning-oreilly-com.cobalt.champlain.edu/library/view/advanced-chipless-rfid/9781119227311/
+
+https://www-statista-com.cobalt.champlain.edu/study/11648/mobile-payments-statista-dossier/
+
