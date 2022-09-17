@@ -19,3 +19,11 @@ Below are references relevant to near field communication
 | 8         | Ortiz-Yepes, Diego A. “A Review of Technical Approaches to Realizing Near-Field Communication Mobile Payments.” _IEEE Security & Privacy_, vol. 14, no. 04, July 2016, pp. 54–62. _www-computer-org.cobalt.champlain.edu_, https://doi.org/10.1109/MSP.2016.75.                                            |
 |           |                                             |
 | 9         | Syed, Ahson. _Near Field Communications Handbook_. 1st edition, Auerbach Publications, 2016. _learning-oreilly-com.cobalt.champlain.edu_, https://learning.oreilly.com/library/view/near-field-communications/9781420088151/.                                            |
+
+
+---
+raw links: 
+
+https://dl-acm-org.cobalt.champlain.edu/doi/10.1145/3098954.3103161
+https://dl-acm-org.cobalt.champlain.edu/doi/10.1145/2766498.2774984
+https://dl-acm-org.cobalt.champlain.edu/doi/10.1145/3018896.3025144
