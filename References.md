@@ -27,3 +27,4 @@ raw links:
 https://dl-acm-org.cobalt.champlain.edu/doi/10.1145/3098954.3103161
 https://dl-acm-org.cobalt.champlain.edu/doi/10.1145/2766498.2774984
 https://dl-acm-org.cobalt.champlain.edu/doi/10.1145/3018896.3025144
+https://discovery-ebsco-com.cobalt.champlain.edu/c/uomcmi/details/4me23cr5jz?q=near%20field%20communication
