@@ -2,9 +2,9 @@ Below are references relevant to near field communication
 
 | Corresponding Source #  | Citation/notes |
 | --------- | -------------- |
-| 1         | Akter, Sajeda, Tusher Chakraborty, et al. _Can You Get into the Middle of Near Field Communication?_ IEEE Computer Society, 2017, pp. 365–73. _www-computer-org.cobalt.champlain.edu_, https://doi.org/10.1109/LCN.2017.39. | 
-| 1         | Information on man-in-the-middle attacks for NFC technology | 
-| 2         | Akter, Sajeda, Sriram Chellappan, et al. “Man-in-the-Middle Attack on Contactless Payment over NFC Communications: Design, Implementation, Experiments and Detection.” _IEEE Transactions on Dependable and Secure Computing_, vol. 18, no. 06, Nov. 2021, pp. 3012–23. www-computer-org.cobalt.champlain.edu, https://doi.org/10.1109/TDSC.2020.3030213.|
+| 1         |Akinyokun, Nicholas, and Vanessa Teague. “Security and Privacy Implications of NFC-Enabled Contactless Payment Systems.” _Proceedings of the 12th International Conference on Availability, Reliability and Security_, Association for Computing Machinery, 2017, pp. 1–10. _ACM Digital Library_, https://doi.org/10.1145/3098954.3103161. | 
+| 1         |  | 
+| 2         | Akter, Sajeda, Tusher Chakraborty, et al. _Can You Get into the Middle of Near Field Communication?_ IEEE Computer Society, 2017, pp. 365–73. _www-computer-org.cobalt.champlain.edu_, https://doi.org/10.1109/LCN.2017.39. |
 | 2         |   Information on man-in-the-middle attacks for NFC technology   | 
 | 3         |  Akter, Sajeda, Sriram Chellappan, et al. “Man-in-the-Middle Attack on Contactless Payment over NFC Communications: Design, Implementation, Experiments and Detection.” _IEEE Transactions on Dependable and Secure Computing_, vol. 18, no. 06, Nov. 2021, pp. 3012–23. _www-computer-org.cobalt.champlain.edu_, https://doi.org/10.1109/TDSC.2020.3030213.                                                           | 
 | 3          |                                             |          
