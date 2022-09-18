@@ -37,3 +37,31 @@ In this will be testing out how to write to an NFC tag for a purpose
 ### Malicious Tag
 
 In this we would attempt to create a malicious NFC tag Proof of Concept to leverage information
+
+## Tap-to-pay
+For this we will look specifically at tap-to-pay and its overall security
+ 
+### compare technologies 
+
+In this testing we will be testing tap-to-pay's security versus the following different technologies.
+
+ - credit card chip insert
+ - credit card swipe
+ - RFID tap and swipe
+
+## Offensive Security 
+
+For this testing we will be doing testing the limits of NFC and RFID and by trying to "break" the technology.
+
+
+### Proxmark 
+
+We will utilize a tool called Proxmark, it has many capabilities for RFID testing and is referred to as a "Swiss army knife" for pentesting. 
+
+### vulnerabilities
+
+We will test different vulnerabilities that NFC and RFID are susceptible to these include:
+
+- skimming attacks
+- man-in-the middle attacks
+- session replay attacks 
