@@ -3,4 +3,4 @@ Welcome to the Capstone wiki! This is where all documentation for our capstone p
 
 - [[Potential Topic List]]
 - [[References]]
-- [[Topic Decomposition]]
+- [[Mindmap and Topic Decomposition]]
