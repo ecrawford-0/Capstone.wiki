@@ -28,6 +28,7 @@ Below are references relevant to near field communication
 | 12        |    Information on NFC Mobile Payments   |
 | 13        |  Syed, Ahson. _Near Field Communications Handbook_. 1st edition, Auerbach Publications, 2016. _learning-oreilly-com.cobalt.champlain.edu_, https://learning.oreilly.com/library/view/near-field-communications/9781420088151/.                                                                                              |
 | 13        |    Information on NFC      |
-
+| 14        | https://dl-acm-org.cobalt.champlain.edu/doi/10.1145/2007052.2007083 |
+| 14        | RFID enabled cards skimming                                         |
 
 ---
