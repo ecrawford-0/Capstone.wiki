@@ -30,5 +30,6 @@ Below are references relevant to near field communication
 | 13        |    Information on NFC      |
 | 14        | https://dl-acm-org.cobalt.champlain.edu/doi/10.1145/2007052.2007083 |
 | 14        | RFID enabled cards skimming                                         |
-
+| 15        | https://www-computer-org.cobalt.champlain.edu/csdl/proceedings-article/iih-msp/2007/29940265/12OmNxxNbXD |
+| 15        | Security Analysis of RFID |
 ---
