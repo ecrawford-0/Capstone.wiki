@@ -8,7 +8,7 @@ RFID communication consists of three key components: an antenna, a transceiver, 
 An RFID tag is the unique identifier. A tag consists of a chip and an antenna and can have up to 2kb of storage. 
 
 RFID Tags come in two forms:
-* **Active:** The Tag is always powered on and are always advertising their identity to nearby readers. This is used in Airplanes to transmit their location.
+* **Active:** The Tag is always powered on and are always advertising their identity to nearby readers. EX: AirFinder. 
 * **Passive:** The Tag is dead and is awakes upon receiving radio frequencies. These are often used for taking inventory.
 
 
