@@ -34,6 +34,6 @@ Below are references relevant to near field communication
 | 15        | Security Analysis of RFID |
 | 16        | Ahmed, Mohammed Riyaz. An Introduction to RFID Systems. TechRxiv, 9 Aug. 2022. www.techrxiv.org, https://doi.org/10.36227/techrxiv.20438616.v1. |
 | 16        | Information on RFID and RFID Systems
-| 17        | Proctor, Bob. Active Vs. Passive RFID For Location Tracking | Link Labs. https://www.link-labs.com/blog/active-vs-passive-rfid. Accessed 30 Sept. 2022. |
+| 17        | Proctor, Bob. Active Vs. Passive RFID For Location Tracking Link Labs. https://www.link-labs.com/blog/active-vs-passive-rfid. Accessed 30 Sept. 2022. |
 | 17        | Active vs Passive RFID |
 ---
