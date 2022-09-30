@@ -15,7 +15,7 @@ RFID Tags come in two forms:
 <img width="376" alt="image" src="https://user-images.githubusercontent.com/59936853/193302434-aac6e202-45de-496c-871c-0249028f468c.png"> (16)
 
 ### Magnetic Stripes
-Many RFID cards, like School Idea or Credit Cards, have a black strip on the bottom which interface with the reader. This is a magnetic stripe, which is essentially a form of visual encryption used to hide a barcode from view. Barcodes in plain view can be translated into the unique identifier that they represent. 
+Many RFID cards, like School Id or Credit Cards, have a black strip on the bottom which interface with the reader. This is a magnetic stripe, which is essentially a form of visual encryption used to hide a barcode from view. Barcodes in plain view can be translated into the unique identifier that they represent. 
 
 ## Citations
 [16](https://github.com/ecrawford-0/Capstone/wiki/References)
