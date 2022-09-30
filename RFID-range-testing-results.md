@@ -16,4 +16,9 @@ The maximum distance that the ID card could be read in the optimal positioning w
 
 ![RFID_range](https://user-images.githubusercontent.com/59936853/193360215-90b4e99e-8f8a-4c79-9ad5-3d9f9f68f925.jpeg)
 
+The maximum distance that ID card could be read backwards in the same position was ~5.1 CM.
+
+<img width="734" alt="image" src="https://user-images.githubusercontent.com/59936853/193360783-e5568da6-a074-472c-bc94-2ee9927ae5cf.png">
+
+
 
