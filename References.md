@@ -36,4 +36,6 @@ Below are references relevant to near field communication
 | 16        | Information on RFID and RFID Systems
 | 17        | Proctor, Bob. Active Vs. Passive RFID For Location Tracking Link Labs. https://www.link-labs.com/blog/active-vs-passive-rfid. Accessed 30 Sept. 2022. |
 | 17        | Active vs Passive RFID |
+| 18        | Motlagh, Naser Hossein. Near Field Communication (NFC) - A Technical Overview. University of Helsinki, May 2012, https://www.researchgate.net/publication/283498836_Near_Field_Communication_NFC_-_A_technical_Overview.|
+| 18        | Lots of technical information on NFC |
 ---
