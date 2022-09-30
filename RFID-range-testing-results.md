@@ -1,1 +1,19 @@
 ## Introduction
+The range of RFID is highly dependent on the type of Transponder and Transceiver. Some readers may have boosted frequencies depending on what data it is looking for and the transponder may have a longer range if it is active.
+
+## ID Card Range Test
+For this test we utilized the Champlain College ID card and a 194 Saint Paul Street apartment door reader.
+
+### Procedure
+* A simple 12 inch ruler was aligned from the reader. 
+* Tester slowly moved the ID Card closer to the reader along the ruler. 
+* When the door unlocked, the distance of the card was noted in CM.
+* Test was performed multiple times to ensure accurate data.
+* Additional tests were run with the card in different positions.
+
+### Results
+The maximum distance that the ID card could be read in the optimal positioning was ~7.3 CM.
+
+![RFID_range](https://user-images.githubusercontent.com/59936853/193360215-90b4e99e-8f8a-4c79-9ad5-3d9f9f68f925.jpeg)
+
+
