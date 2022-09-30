@@ -3,7 +3,11 @@
 The following mindmap and outline represent an initial decomposition of the RFID/NFC topic
 
 ## Mindmap
-![image](https://user-images.githubusercontent.com/61421800/192812474-790608db-a4cb-454a-88a8-66a5b481f38a.png)
+
+![e69d03e0411211edbc5fd1122256b558 map](https://user-images.githubusercontent.com/61421800/193366942-c2c50d14-0994-4ddb-8ec0-45bb8fff90f4.png)
+
+
+
 ## Outline
 
 # RFID/NFC
