@@ -6,6 +6,9 @@
 This is where all documentation for our capstone project will reside:
 
 ## Table of Contents
-- [[Potential Topic List]]
+- [[NFC]]
+- [[RFID]]
 - [[References]]
+- [[Potential Topic List]]
 - [[Mindmap and Topic Decomposition]]
+- [[Backup Disaster Recovery Planning]]
