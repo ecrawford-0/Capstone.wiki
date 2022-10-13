@@ -2,6 +2,7 @@
 **A Champlain College Capstone by Blaise Notter and Emily Crawford**
 
 ## Table of Contents
+- [[Methodology]]
 - [[NFC]]
 - [[RFID]]
 - [[References]]
