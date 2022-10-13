@@ -20,5 +20,4 @@ NFC is most known for its use in contactless mobile payments, but have other app
 
 Motlagh, Naser Hossein. Near Field Communication (NFC) - A Technical Overview. University of Helsinki, May 2012, https://www.researchgate.net/publication/283498836_Near_Field_Communication_NFC_-_A_technical_Overview.
 
-[19](http://www.123seminarsonly.com/Seminar-Reports/023/46910687-Near-Field-Communications-Review.pdf)
-
+Riyazuddin, Mohammed. _NFC: A Review of the Technology, Applications and Security_. http://www.123seminarsonly.com/Seminar-Reports/023/46910687-Near-Field-Communications-Review.pdf. 
