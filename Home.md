@@ -1,4 +1,4 @@
-### Welcome to the Near Field Communication Security wiki!
+## Welcome to the Near Field Communication Security wiki!
 **A Champlain College Capstone by Blaise Notter and Emily Crawford** 
 
 ***
