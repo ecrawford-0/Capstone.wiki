@@ -29,7 +29,19 @@ In this will be testing for general information about RFID and Near Field Commun
 
 ### Range of Communication 
 
-## Writing to an NFC Tag
+### Flipper Zero
+Flipper Zero is a portable mutli tool for pentesting that has RFID/NFC capabilities. 
+This will allow us to test the following:
+
+**Read RFID & NFC**
+
+**Write RFID**
+
+**Emulate RFID & NFC**
+
+**Test Corresponding Mobile App**
+
+### Writing to an NFC Tag
 
 In this will be testing out how to write to an NFC tag for a purpose
 
