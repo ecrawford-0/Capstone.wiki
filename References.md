@@ -1,4 +1,6 @@
-Below are references relevant to near field communication
+The following table includes references related to NFC and RFID.
+
+
 
 | Corresponding Source #  | Citation/notes |
 | --------- | -------------- |
