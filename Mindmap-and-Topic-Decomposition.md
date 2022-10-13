@@ -33,13 +33,13 @@ In this will be testing for general information about RFID and Near Field Commun
 Flipper Zero is a portable mutli tool for pentesting that has RFID/NFC capabilities. 
 This will allow us to test the following:
 
-**Read RFID & NFC**
+* Read RFID & NFC
 
-**Write RFID**
+* Write RFID
 
-**Emulate RFID & NFC**
+* Emulate RFID & NFC
 
-**Test Corresponding Mobile App**
+* Test Corresponding Mobile App
 
 ### Writing to an NFC Tag
 
