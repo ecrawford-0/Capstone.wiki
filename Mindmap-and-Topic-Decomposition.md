@@ -29,10 +29,6 @@ In this will be testing for general information about RFID and Near Field Commun
 
 ### Range of Communication 
 
-### Encryption Method
-
-### Network Protocol Used
-
 ## Writing to an NFC Tag
 
 In this will be testing out how to write to an NFC tag for a purpose
