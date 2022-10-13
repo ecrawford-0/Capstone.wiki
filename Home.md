@@ -5,7 +5,7 @@
 
 This is where all documentation for our capstone project will reside:
 
-
+## Table of Contents
 - [[Potential Topic List]]
 - [[References]]
 - [[Mindmap and Topic Decomposition]]
