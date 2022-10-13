@@ -2,11 +2,18 @@
 **A Champlain College Capstone by Blaise Notter and Emily Crawford**
 
 
-## Table of Contents
-- [🔬 Methodology 🔬](https://github.com/ecrawford-0/Capstone/wiki/Methodology)
-- [📶 NFC 📶](https://github.com/ecrawford-0/Capstone/wiki/NFC)
-- [📻 RFID 📻](https://github.com/ecrawford-0/Capstone/wiki/RFID)
-- [📄 References 📄](https://github.com/ecrawford-0/Capstone/wiki/References)
+## Topics
+The following topics are broken down by whether a page was on planning, research, or field testing
+
+### Planning
 - [💡 Potential Topic List 💡](https://github.com/ecrawford-0/Capstone/wiki/Potential-Topic-List)
 - [🧠 Mindmap and Topic Decomposition 🧠](https://github.com/ecrawford-0/Capstone/wiki/Mindmap-and-Topic-Decomposition)
 - [⚠️ Backup Disaster Recovery Planning ⚠️](https://github.com/ecrawford-0/Capstone/wiki/Backup-Disaster-Recovery-Planning)
+
+### Research
+- [📶 NFC Overview 📶](https://github.com/ecrawford-0/Capstone/wiki/NFC-Overview)
+- [📻 RFID Overview📻](https://github.com/ecrawford-0/Capstone/wiki/RFID-Overview)
+- [📄 References 📄](https://github.com/ecrawford-0/Capstone/wiki/References)
+
+### Field Testing
+- [🔬 Methodology and Procedures 🔬](https://github.com/ecrawford-0/Capstone/wiki/Methodology)
