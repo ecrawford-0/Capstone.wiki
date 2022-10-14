@@ -1,7 +1,9 @@
 ## Introduction
-The range of RFID is highly dependent on the type of Transponder and Transceiver. Some readers may have boosted frequencies depending on what data it is looking for and the transponder may have a longer range if it is active.
+
 
 ## ID Card Range Test
+The range of RFID is highly dependent on the type of Transponder and Transceiver. Some readers may have boosted frequencies depending on what data it is looking for and the transponder may have a longer range if it is active.
+
 For this test we utilized the Champlain College ID card and a 194 Saint Paul Street apartment door reader.
 
 ### Procedure
