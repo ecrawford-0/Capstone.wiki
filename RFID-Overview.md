@@ -20,7 +20,7 @@ Many RFID cards, like School Id or Credit Cards, have a black strip on the botto
 ### Range
 According to our findings testing RFID range with Champlain College ID and 194 Saint Paul Street apartment door, when using the card in the optimal positioning the range was ~7.3 CM 
 
-- [[RFID range testing results]]
+- [[Basic RFID Range Testing]]
 
 ## Citations
 [16](https://github.com/ecrawford-0/Capstone/wiki/References)
