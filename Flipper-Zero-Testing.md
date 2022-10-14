@@ -1,5 +1,5 @@
 ## Introduction
-This page will include methodology and testing using the Flipper Zero Testing
+This page will include methodology and testing results using the Flipper Zero Testing
 
 
 ## Research/References
