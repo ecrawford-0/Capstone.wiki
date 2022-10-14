@@ -76,3 +76,7 @@ We will test different vulnerabilities that NFC and RFID are susceptible to some
 - skimming attacks
 - man-in-the middle attacks
 - session replay attacks 
+
+### EZ-Pass
+
+_This is a wishlist item we brainstormed about since EZ-Pass is an RFID based technology This item is very far out, and not in any way a priority item. We just want wanted keep note of it._
