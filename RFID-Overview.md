@@ -18,7 +18,9 @@ RFID Tags come in two forms:
 Many RFID cards, like School Id or Credit Cards, have a black strip on the bottom which interface with the reader. This is a magnetic stripe, which is essentially a form of visual encryption used to hide a barcode from view. Barcodes in plain view can be translated into the unique identifier that they represent. 
 
 ### Range
-Test range of ID card
+According to our findings testing RFID range with Champlain College ID and 194 Saint Paul Street apartment door, when using the card in the optimal positioning the range was ~7.3 CM 
+
+- [[RFID range testing results]]
 
 ## Citations
 [16](https://github.com/ecrawford-0/Capstone/wiki/References)
