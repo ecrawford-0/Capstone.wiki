@@ -20,8 +20,12 @@ For our Capstone we will be using this device to read and write to NFC tags and 
 ## Objects
 The following objects will be used for testing RFID and NFC security.
 
-### T5577 rewritable RFID card
-Required for RFID testing
+### [T5577 rewritable RFID card](https://www.redteamtools.com/T5577-rewritable-RFID-card)
+The T5577 rewritable RFID card is a blank card that can have RFID data written to it.
 
-###  NFC Tags
-Required for testing NFC reading and writing 
+For our Capstone we will be using this object to write and read RFID data on it.
+
+###  [NFC Tags](https://www.amazon.com/NTAG215-programmable-NFC-Enabled-Smartphones-Devices/dp/B091FCB27T/ref=sr_1_25?keywords=nfc%2Btags&qid=1664566217&qu=eyJxc2MiOiI1LjY0IiwicXNhIjoiNS40NSIsInFzcCI6IjUuNDMifQ%3D%3D&sr=8-25&th=1)
+These tags are blank and writeable by NFC.
+
+or our Capstone we will be using these tags to read NFC data and write NFC data to them.
