@@ -9,7 +9,7 @@ The following topics are broken down by whether a page was on planning, research
 - [ Potential Topic List ](https://github.com/ecrawford-0/Capstone/wiki/Potential-Topic-List)
 - [ Mindmap and Topic Decomposition ](https://github.com/ecrawford-0/Capstone/wiki/Mindmap-and-Topic-Decomposition)
 - [ Backup Disaster Recovery Planning ](https://github.com/ecrawford-0/Capstone/wiki/Backup-Disaster-Recovery-Planning)
-- [ Required Hardware### ](https://github.com/ecrawford-0/Capstone/wiki/Required-Hardware)
+- [ Required Hardware ](https://github.com/ecrawford-0/Capstone/wiki/Required-Hardware)
 ### 🔬 Research 🔬 
 - [ NFC Overview ](https://github.com/ecrawford-0/Capstone/wiki/NFC-Overview)
 - [ RFID Overview ](https://github.com/ecrawford-0/Capstone/wiki/RFID-Overview)
