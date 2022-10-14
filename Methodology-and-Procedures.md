@@ -11,6 +11,3 @@ For all tests we will be conducting we will follow these general steps:
 4. Perform test, and record/document results.
 5. If needed repeat the test to confirm results. 
 
-
-### Flipper Zero
-**Documentation**: https://docs.flipperzero.one/
