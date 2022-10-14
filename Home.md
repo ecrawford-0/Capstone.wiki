@@ -1,5 +1,6 @@
 ## Welcome to the Near Field Communication Security wiki!
 **A Champlain College Capstone by Blaise Notter and Emily Crawford**
+Our mission is to determine the security and associated risks of using Near Field Communication in daily life
 
 
 ## Topics
