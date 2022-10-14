@@ -5,15 +5,15 @@
 ## Topics
 The following topics are broken down by whether a page was on planning, research, or field testing
 
-### Planning
-- [💡 Potential Topic List 💡](https://github.com/ecrawford-0/Capstone/wiki/Potential-Topic-List)
-- [🧠 Mindmap and Topic Decomposition 🧠](https://github.com/ecrawford-0/Capstone/wiki/Mindmap-and-Topic-Decomposition)
-- [⚠️ Backup Disaster Recovery Planning ⚠️](https://github.com/ecrawford-0/Capstone/wiki/Backup-Disaster-Recovery-Planning)
-- [📟 Required Hardware 📟](https://github.com/ecrawford-0/Capstone/wiki/Required-Hardware)
-### Research
-- [📶 NFC Overview 📶](https://github.com/ecrawford-0/Capstone/wiki/NFC-Overview)
-- [📻 RFID Overview 📻](https://github.com/ecrawford-0/Capstone/wiki/RFID-Overview)
-- [📄 References 📄](https://github.com/ecrawford-0/Capstone/wiki/References)
+###  📐 Planning 📐 
+- [ Potential Topic List ](https://github.com/ecrawford-0/Capstone/wiki/Potential-Topic-List)
+- [ Mindmap and Topic Decomposition ](https://github.com/ecrawford-0/Capstone/wiki/Mindmap-and-Topic-Decomposition)
+- [ Backup Disaster Recovery Planning ](https://github.com/ecrawford-0/Capstone/wiki/Backup-Disaster-Recovery-Planning)
+- [ Required Hardware### ](https://github.com/ecrawford-0/Capstone/wiki/Required-Hardware)
+### 🔬 Research 🔬 
+- [ NFC Overview ](https://github.com/ecrawford-0/Capstone/wiki/NFC-Overview)
+- [ RFID Overview ](https://github.com/ecrawford-0/Capstone/wiki/RFID-Overview)
+- [ References ](https://github.com/ecrawford-0/Capstone/wiki/References)
 
-### Field Testing
-- [🔬 Methodology and Procedures 🔬](https://github.com/ecrawford-0/Capstone/wiki/Methodology-and-Procedures)
+### 🔎 Field Testing 🔎 
+- [Methodology and Procedures](https://github.com/ecrawford-0/Capstone/wiki/Methodology-and-Procedures)
