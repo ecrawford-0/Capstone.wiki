@@ -14,4 +14,3 @@
 - [[Flipper Zero Testing]]
 - [[Basic RFID Range Testing]]
 
-[🏠 Home 🏠](https://github.com/ecrawford-0/Capstone/wiki/) 
