@@ -1,22 +1,23 @@
 ## Introduction
-The following page will include methodology and testing results for Basic RFID Range testing. The overall goal of this test is for us to gain an understanding of how far a malicious actor would need to be to steal data from a RFID card.
+The following page will include methodology and testing results for Basic RFID Range testing. The overall goal of this test is for us to gain an understanding of how close a malicious actor would need to be to steal data from a RFID card.
  
 ## Research/References 
 The range of RFID is highly dependent on the type of Transponder and Transceiver. Some readers may have boosted frequencies depending on what data it is looking for and the transponder may have a longer range if it is active.
 
 ## Testing Procedure
-The following includes the testing procedure we followed to conduct the range capabilities of RFID. 
+The following includes the testing procedure we used to conduct the range capabilities of RFID. 
 
 ### Materials used
 - A simple 12 inch ruler
+- A Phone
 - A Champlain ID card (transponder)
 - 194 Saint Paul Street RFID apartment door reader (transceiver)
 ### Procedure
 
 For this test two people were required.
-1. First Person A would align the ruler against the reader.
+1. Person A would align the ruler against the reader and hold a phone for recording purposes.
 2. Person B would slowly move the ID closer to the reader, moving along the ruler. 
-3. When the door unlocked, Person B would make note of how far the ID was from the reader in centimeters.
+3. When the door unlocked, Person A would make note of how far the ID was from the reader in centimeters.
 4. Test was repeated multiple times to ensure accurate data.
 5. Additional tests were conducted with the card being held in different orientations.
 
