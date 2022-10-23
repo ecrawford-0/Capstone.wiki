@@ -8,9 +8,8 @@ In using the Flipper Zero it is important to understand the full extend of what 
 ### Sources
 These sources help to clearly identify the laws and regulations to follow when using the Flipper Zero.
 
-- "H.R.4718 - 99th Congress (1985-1986): Computer Fraud and Abuse Act of 1986." Congress.gov, Library of Congress, 16 October 1986, http://www.congress.gov/.
-- Crimes and Criminal Procedure. https://legislature.vermont.gov/statutes/chapter/13/087. Accessed 23 Oct. 2022.
-
+- [H.R.4718 - Computer Fraud and Abuse Act of 1986](https://www.congress.gov/bill/99th-congress/house-bill/4718#:~:text=Computer%20Fraud%20and%20Abuse%20Act%20of%201986%20%2D%20Amends%20the%20Federal,the%20computer%20files%20of%20another.)
+- [Vermont’s Computer Crime Chapter (13 V.S.A. Chapter 87)](https://legislature.vermont.gov/statutes/chapter/13/087)
 
 ## Ethical Concerns
 
@@ -18,9 +17,12 @@ These sources help to clearly identify the laws and regulations to follow when u
 Another concern that arises from using the Flipper Zero. The device can read, copy, and then write RFID cards. This leads to the possibility of creating copies of our Champlain IDs/work IDs. This is an ethical concern because for a few reasons. First each student was entrusted to use their student ID for just themselves and not other people. These IDs can be used to gain unauthorized access to certain buildings/resources. Another ethical concern is that some companies utilize RFID IDs but don't put any employee pictures or company branding on them. Using the Flipper's copying and writing capabilities someone could have an easier time making copies of a generic looking ID versus something more information/branding on it. 
 
 ## Mitigations
-For concerns related to copying our Champlain ID we can make sure not to write to RFID cards so we don't accidently copy and save our IDs. For any tests where there would be copying IDs we would need to create a standard procedure that we would follow to minimize likelihood to error. For the second concern.
+For concerns related to copying our Champlain ID we can make sure not to write to RFID cards so we don't accidently copy and save our IDs. For any tests where there would be copying IDs we would need to create a standard procedure that we would follow to minimize likelihood to error. For the second concern, while it won't have much if any impact on us because we shouldn't be doing any long range testing. On the off-chance we would be doing any type of long range testing, again we would have a procedure for disposing of data collected.
 
 ## Sources
 
-()[https://catalog.champlain.edu/content.php?catoid=32&navoid=861]
-### Mitigation
+The first source highlights the college's policy. The section on Technology Lab and Studio Usage states information about student ID usage and access control.
+
+_Academic Information and Policies - Champlain College - Acalog ACMSTM_. https://catalog.champlain.edu/content.php?catoid=32&navoid=861. Accessed 23 Oct. 2022.
+
+This second source highlights 
