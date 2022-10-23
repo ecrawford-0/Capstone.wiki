@@ -8,8 +8,9 @@ In using the Flipper Zero it is important to understand the full extend of what 
 ### Sources
 These sources help to clearly identify the laws and regulations to follow when using the Flipper Zero.
 
-- [H.R.4718 - Computer Fraud and Abuse Act of 1986](https://www.congress.gov/bill/99th-congress/house-bill/4718#:~:text=Computer%20Fraud%20and%20Abuse%20Act%20of%201986%20%2D%20Amends%20the%20Federal,the%20computer%20files%20of%20another.)
-- [Vermont’s Computer Crime Chapter (13 V.S.A. Chapter 87)](https://legislature.vermont.gov/statutes/chapter/13/087)
+- "H.R.4718 - 99th Congress (1985-1986): Computer Fraud and Abuse Act of 1986." Congress.gov, Library of Congress, 16 October 1986, http://www.congress.gov/.
+- Crimes and Criminal Procedure. https://legislature.vermont.gov/statutes/chapter/13/087. Accessed 23 Oct. 2022.
+
 
 ## Ethical Concerns
 
