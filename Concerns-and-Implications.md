@@ -25,4 +25,6 @@ The first source highlights the college's policy. The section on Technology Lab 
 
 _Academic Information and Policies - Champlain College - Acalog ACMSTM_. https://catalog.champlain.edu/content.php?catoid=32&navoid=861. Accessed 23 Oct. 2022.
 
-This second source highlights 
+This second source highlights ethical and privacy concerns about RFID, it also mentions how to stop RFID tags from transmitting such as using technology such as a faraday cage/blocker tags. This information could possibly be helpful if we do decide to do any long range testing, we could use principles discussed to limit the range in which we read RFID devices.
+
+Francom, Joseph. “RFID: A SURVEY OF ETHICAL AND PRIVACY CONCERNS.” _Issues In Information Systems, 2007. DOI.org (Crossref)_, https://doi.org/10.48009/2_iis_2007_336-340.
