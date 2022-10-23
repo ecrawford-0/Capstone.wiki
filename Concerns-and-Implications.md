@@ -12,6 +12,14 @@ These sources help to clearly identify the laws and regulations to follow when u
 - [Vermont’s Computer Crime Chapter (13 V.S.A. Chapter 87)](https://legislature.vermont.gov/statutes/chapter/13/087)
 
 ## Ethical Concerns
+
 ### Personal Information & Access Control
-Another concern that arises from using the Flipper Zero. The device can read, copy, and then emulate RFID cards. This leads to the possibility of creating copies of our Champlain IDs.
+Another concern that arises from using the Flipper Zero. The device can read, copy, and then write RFID cards. This leads to the possibility of creating copies of our Champlain IDs/work IDs. This is an ethical concern because for a few reasons. First each student was entrusted to use their student ID for just themselves and not other people. These IDs can be used to gain unauthorized access to certain buildings/resources. Another ethical concern is that some companies utilize RFID IDs but don't put any employee pictures or company branding on them. Using the Flipper's copying and writing capabilities someone could have an easier time making copies of a generic looking ID versus something more information/branding on it. 
+
+## Mitigations
+For concerns related to copying our Champlain ID we can make sure not to write to RFID cards so we don't accidently copy and save our IDs. For any tests where there would be copying IDs we would need to create a standard procedure that we would follow to minimize likelihood to error. For the second concern.
+
+## Sources
+
+()[https://catalog.champlain.edu/content.php?catoid=32&navoid=861]
 ### Mitigation
