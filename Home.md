@@ -15,6 +15,7 @@ The following topics are broken down by whether a page was on planning, research
 ### 🔬 Research 🔬 
 - [ NFC Overview ](https://github.com/ecrawford-0/Capstone/wiki/NFC-Overview)
 - [ RFID Overview ](https://github.com/ecrawford-0/Capstone/wiki/RFID-Overview)
+- [Concerns and Implications ](https://github.com/ecrawford-0/Capstone/wiki/Concerns-and-Implications)
 - [ References ](https://github.com/ecrawford-0/Capstone/wiki/References)
 
 ### 🔎 Field Testing 🔎 
