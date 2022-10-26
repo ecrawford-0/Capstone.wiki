@@ -22,3 +22,13 @@ The following topics are broken down by whether a page was on planning, research
 - [Methodology and Procedures](https://github.com/ecrawford-0/Capstone/wiki/Methodology-and-Procedures)
 - [[Flipper Zero Testing]]
 - [[Basic RFID Range Testing]]
+
+## Kanban
+
+- [Kanban] (https://github.com/users/ecrawford-0/projects/1)
+
+## Milestones
+### Milestone 1
+- [Milestone 1](https://github.com/ecrawford-0/Capstone/milestone/1)
+### Milestone 2
+- [Milestone 2](https://github.com/ecrawford-0/Capstone/milestone/2)
