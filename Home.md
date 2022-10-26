@@ -25,7 +25,7 @@ The following topics are broken down by whether a page was on planning, research
 
 ## Kanban
 
-- [Kanban] (https://github.com/users/ecrawford-0/projects/1)
+- [Kanban](https://github.com/users/ecrawford-0/projects/1)
 
 ## Milestones
 ### Milestone 1
