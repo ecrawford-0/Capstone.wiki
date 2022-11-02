@@ -33,6 +33,7 @@ Below are the results of the RFID Defense Testing.
 | Valonic.com | Blocked at range, fails at close proximity | 
 | Alpine River |Blocked at range, fails at close proximity | 
 
+
 **Findings**
 
 *NOTE: Identifiable credentials retrieved by Flipper are blacked out in all screenshots.*
@@ -40,6 +41,8 @@ Below are the results of the RFID Defense Testing.
 Control - Champlain ID initial scan. 
 
 <img width ="750" alt ="image" src="https://user-images.githubusercontent.com/59936853/199611680-edb249ef-0b93-4af0-9ec8-fcde76fce1b5.png">
+
+
 
 Alpine River Credit Card Protection Sleeve
 
@@ -50,6 +53,8 @@ Detection:
 Range of detection:
 
 <img width ="750" alt ="image" src="https://user-images.githubusercontent.com/59936853/199612280-0ff70669-f3b2-40db-84e1-d56cad471e18.png">
+
+
 
 valonic.com RFID Protection Sleeve
 
@@ -66,11 +71,7 @@ Range of detection:
 <img width ="750" alt ="image" src="https://user-images.githubusercontent.com/59936853/199612646-22769888-fa66-49a0-b73e-1b18d199717e.png">
 
 
-
-
-
-Range of detection:
-
+Fossil RFID Protected Wallet
 
 
 
