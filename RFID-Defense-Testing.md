@@ -34,17 +34,15 @@ Below are the results of the RFID Defense Testing.
 | Alpine River |Blocked at range, fails at close proximity | 
 
 
-**Findings**
-
 *NOTE: Identifiable credentials retrieved by Flipper are blacked out in all screenshots.*
 
-Control - Champlain ID initial scan. 
+**Control** - Champlain ID initial scan. 
 
 <img width ="750" alt ="image" src="https://user-images.githubusercontent.com/59936853/199611680-edb249ef-0b93-4af0-9ec8-fcde76fce1b5.png">
 
 
 
-Alpine River Credit Card Protection Sleeve
+**Alpine River Credit Card Protection Sleeve**
 
 Detection:
 
@@ -56,7 +54,7 @@ Range of detection:
 
 
 
-valonic.com RFID Protection Sleeve
+**Valonic.com RFID Protection Sleeve**
 
 Detection (front):
 
@@ -71,14 +69,14 @@ Range of detection:
 <img width ="750" alt ="image" src="https://user-images.githubusercontent.com/59936853/199612646-22769888-fa66-49a0-b73e-1b18d199717e.png">
 
 
-Fossil RFID Protected Wallet
+**Fossil RFID Protected Wallet**
 
 For this wallet it was discovered that the card was protected up until it was placed in the cash fold. All other pockets provide full protection from the Flipper Zero.
  
 <img width ="750" alt ="image" src="https://user-images.githubusercontent.com/59936853/199615625-98a2ec00-16c6-45f9-9622-8a2c885b3b67.png">
 
 
-Baggallini RFID Protected Purse
+**Baggallini RFID Protected Purse**
 
 This image is to show the RFID protected pocket that a card most be placed into to block the Flipper Zero.
 
