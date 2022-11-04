@@ -11,6 +11,9 @@ This page will include methodology and testing for NFC range capabilities, and h
 ## Testing Procedure
 The following includes testing procedure we used to determine the range capabilities of NFC.
 
+![image](https://user-images.githubusercontent.com/61421800/200066947-d028d291-9f99-416b-9c13-927daefe2ee0.png)
+
+
 ### Materials USed 
 
 - UID Mifare 1k NFC card
