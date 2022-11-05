@@ -4,8 +4,7 @@ The following mindmap and outline represent an initial decomposition of the RFID
 
 ## Mindmap
 
-![e69d03e0411211edbc5fd1122256b558 map](https://user-images.githubusercontent.com/61421800/193366942-c2c50d14-0994-4ddb-8ec0-45bb8fff90f4.png)
-
+![image](https://user-images.githubusercontent.com/61421800/200137173-306f83a5-b1c0-4599-824f-a8eb7d294814.png)
 
 
 ## Outline
