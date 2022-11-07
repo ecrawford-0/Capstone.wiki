@@ -42,4 +42,6 @@ The following table includes references related to NFC and RFID.
 | 18        | Lots of technical information on NFC |
 | 19        |  Riyazuddin, Mohammed. _NFC: A Review of the Technology, Applications and Security_. http://www.123seminarsonly.com/Seminar-Reports/023/46910687-Near-Field-Communications-Review.pdf.                           |
 | 19        | overview of nfc and security concerns                             |    
+| 20        |   “RFID Range. What Affects The Distance You Expect RFID To Work Over?” _Wireless Technology Advisor_, https://www.wireless-technology-advisor.com/rfid-range.html. Accessed 7 Nov. 2022.                                                                 |
+| 20        |  information on what impacts the RFID range                                                                 |
 ---
