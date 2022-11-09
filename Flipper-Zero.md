@@ -1,6 +1,30 @@
 ## Introduction
 This page will include methodology and testing results using the Flipper Zero Testing
 
+## RFID
+This section is all about using RFID with Flipper.
+
+### Read
+To read RFID with Flipper: Navigate to 125 kHz RFID
+<img width="750" alt="image" src="https://user-images.githubusercontent.com/59936853/200707562-4a7d32e3-9962-4fd8-83ff-1df117a4569d.png">
+
+Click "Read" and place the Flipper ontop of the RFID card to be read. After a moment, the Flipper will collect the data. Press the right arrow to access the "more" section to save the RFID card data to the device.
+
+<img width="750" alt="image" src="https://user-images.githubusercontent.com/59936853/200708212-5dde636f-8779-4dbf-8008-60b280c559d1.png">
+
+
+### Emulate
+After reading RFID data, press the right arrow to access the "more" section and then select "Emulate". The Flipper will now work as the RFID card data.
+
+<img width="750" alt="image" src="https://user-images.githubusercontent.com/59936853/200708482-e53b46da-b0e0-4b8a-954e-4f7472567651.png">
+
+
+### Write
+After reading RFID data, press the right arrow to access the "more" section and then select "Write". Place a blank RFID card underneath the Flipper and data will be written to the card.
+
+<img width="750" alt="image" src="https://user-images.githubusercontent.com/59936853/200708698-dbbcb99a-6a3c-429b-9864-c5f0c60b2875.png">
+
+
 ## Mobile App
 The Flipper Mobile App is used a companion to the Flipper. It can be used to manage and share stored data, act as a remote control, and reference version and health. 
 
