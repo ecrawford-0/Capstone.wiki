@@ -1,6 +1,9 @@
 ## Introduction
 This page will include methodology and testing results using the Flipper Zero Testing
 
+## Testing Procedure
+The following includes testing procedure we followed to conduct the test.
+
 ## RFID
 This section is all about using RFID with Flipper.
 
@@ -39,8 +42,6 @@ The Flipper Mobile App is used a companion to the Flipper. It can be used to man
 The following includes research and references related to the Flipper Device.
 https://docs.flipperzero.one/
 
-## Testing Procedure
-The following includes testing procedure we followed to conduct the test.
 
 ## Results 
 
