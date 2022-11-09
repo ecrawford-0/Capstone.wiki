@@ -11,6 +11,6 @@
 
 ### 🔎 Field Testing 🔎 
 - [Methodology and Procedures](https://github.com/ecrawford-0/Capstone/wiki/Methodology-and-Procedures)
-- [[Flipper Zero Testing]]
+- [[Flipper Zero]]
 - [[Basic RFID Range Testing]]
 
