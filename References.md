@@ -45,3 +45,10 @@ The following table includes references related to NFC and RFID.
 | 20        |   “RFID Range. What Affects The Distance You Expect RFID To Work Over?” _Wireless Technology Advisor_, https://www.wireless-technology-advisor.com/rfid-range.html. Accessed 7 Nov. 2022.                                                                 |
 | 20        |  information on what impacts the RFID range                                                                 |
 ---
+
+
+
+https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-98.pdf
+https://www.asiarfid.com/common-rfid-standards-and-protocols.html
+https://www.iso.org/standard/75672.html
+https://blog.pcisecuritystandards.org/just-published-pci-contactless-payments-on-cots
