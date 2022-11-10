@@ -21,4 +21,13 @@ _note: the standards can't be viewed for free and such, details can't be viewed_
 - [ISO 28560-2:2018](https://www.iso.org/standard/75672.html): Encoding of RFID data based on ISO/IEC 15962 
 - ISO 18092
 
+
 ## PCI 
+
+
+### sources 
+
+https://rfid4u.com/rfid-standards-mandates/
+
+https://rfid4u.com/rfid-regulations/
+
