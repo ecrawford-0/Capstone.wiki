@@ -105,3 +105,12 @@ The following are the results of the test.
 
 ## Conclusion
 
+
+The Ntag213 had the shortest range with an average read distance of cm 3.0cm. 
+
+
+For the two NFC cards they both had slightly longer read distance, the Ntag 215 had an average read distance of 5.3cmm, and the Mifare Classic 1K had an average read distance of 5.7cm. 
+
+In the case for both the cards there wasn't a big difference of whether the card was facing the tag reader or facing away from the reader. It did seem to make some difference of the orientation. For both the cards they were able to read a farther distance when in the vertical position compared to in a horizontal position.  
+
+In the case for the Ntag213 it did make a slight difference for whether the tag was facing towards or away from the reader, but there was an even more noticable difference when the tag was held in a vertical or horizontal orientation.
