@@ -27,6 +27,17 @@ After reading RFID data, press the right arrow to access the "more" section and 
 
 <img width="750" alt="image" src="https://user-images.githubusercontent.com/59936853/200708698-dbbcb99a-6a3c-429b-9864-c5f0c60b2875.png">
 
+## NFC
+### Read
+To read RFID with Flipper: Navigate to NFC
+
+<img width="750" alt="image" src="https://user-images.githubusercontent.com/59936853/201495719-05f0f545-8862-42a3-b218-d037caba42e5.png">
+
+Click "Read" and place the Flipper ontop of the NFC card to be read. After a moment, the Flipper will collect the data. Press the right arrow to access the "more" section to save the NFCcard data to the device.
+
+
+<img width="750" alt="image" src="https://user-images.githubusercontent.com/59936853/201495752-cded9721-ea1b-4e19-bc2d-e9a2b7d53ade.png">
+
 
 ## Mobile App
 The Flipper Mobile App is used a companion to the Flipper. It can be used to manage and share stored data, act as a remote control, and reference version and health. 
@@ -43,6 +54,4 @@ The following includes research and references related to the Flipper Device.
 https://docs.flipperzero.one/
 
 
-## Results 
 
-The following are the results of the test.
