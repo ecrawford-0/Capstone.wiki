@@ -1,8 +1,16 @@
 ## Introduction
-This page will include methodology and testing results using the Flipper Zero Testing
+This page will include methodology and testing tasks using the Flipper Zero.
 
-## Testing Procedure
-The following includes testing procedure we followed to conduct the test.
+## Testing Tasks
+- Read RFID Card
+- Write to RFID Card
+- Emulate RFID
+- Read NFC Card
+- Emulate NFC
+- Test Mobile App
+
+***
+_Tutorials on using Flipper Zero_
 
 ## RFID
 This section is all about using RFID with Flipper.
