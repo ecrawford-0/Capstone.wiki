@@ -13,4 +13,5 @@
 - [Methodology and Procedures](https://github.com/ecrawford-0/Capstone/wiki/Methodology-and-Procedures)
 - [[Flipper Zero]]
 - [[Basic RFID Range Testing]]
-
+- [[Basic NFC Range Testing]]
+- [[Defense Testing]]
