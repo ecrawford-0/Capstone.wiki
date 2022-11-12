@@ -1,7 +1,7 @@
 ## Welcome to the Near Field Communication Security wiki!
 **A Champlain College Capstone by Blaise Notter and Emily Crawford**
 
-Our mission is to determine the security and associated risks of using Near Field Communication in daily life
+Our mission is to determine the security and associated risks of using Near Field Communication in daily life. This technology is widely used in today's world for many purposes. Our goal for the end of the Fall 2022 Semester is to **Emily put this here**
 
 ## Admin
 ### Kanban Project Board
