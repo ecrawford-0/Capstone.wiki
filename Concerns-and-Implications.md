@@ -19,6 +19,14 @@ Another concern that arises from using the Flipper Zero. The device can read, co
 ## Mitigations
 For concerns related to copying our Champlain ID we can make sure not to write to RFID cards so we don't accidently copy and save our IDs. For any tests where there would be copying IDs we would need to create a standard procedure that we would follow to minimize likelihood to error. For the second concern, it won't have much if any impact on us because we shouldn't be doing any long range testing. On the off-chance we would be doing any type of long range testing, again we would have a procedure for disposing of data collected.
 
+## Economical Concerns
+
+### NFC Vender Security Implications
+NFC technology is now widely used by venders as an easy way to manage transactions. Patrons can use tap-to-pay with their bank cards, smart phone, watches, and even biometric implants. The concerns here lies in whether or not this technology can be leveraged by a Threat Actor. Read more: [[Attack Research]]
+
+### Mitigation
+Research into this concern revealed that NFC-related attacks are largely impractical or require a comprised point-of-sale terminal. Due to the limited rage of NFC, inference beyond this is not practical. Additionally, contactless debit and credit cards generally have built-in cryptographic keys that is verified by the card issuing network and bank. Transactions are protected by Triple DES or AES Symmetric Encryption. It's important to note that in the case of communication between two active NFC devices that the range is greatly increased. This leaves space open for interception by a Threat Actor. Otherwise, Venders and Patrons can relax knowing that this technology is generally safe.
+
 ## Sources
 
 The first source highlights the college's policy. The section on Technology Lab and Studio Usage states information about student ID usage and access control.
@@ -28,3 +36,7 @@ _Academic Information and Policies - Champlain College - Acalog ACMSTM_. https:/
 This second source highlights ethical and privacy concerns about RFID, it also mentions how to stop RFID tags from transmitting such as using technology such as a faraday cage/blocker tags. This information could possibly be helpful if we do decide to do any long range testing, we could use principles discussed to limit the range in which we read RFID devices.
 
 Francom, Joseph. “RFID: A SURVEY OF ETHICAL AND PRIVACY CONCERNS.” _Issues In Information Systems, 2007. DOI.org (Crossref)_, https://doi.org/10.48009/2_iis_2007_336-340.
+
+This third source was used to learn more about NFC contactless payments and the feasibility of exploitation. 
+
+Akinyokun, Nicholas, and Vanessa Teague. “Security and Privacy Implications of NFC-Enabled Contactless Payment Systems.” Proceedings of the 12th International Conference on Availability, Reliability and Security, Association for Computing Machinery, 2017, pp. 1–10. ACM Digital Library, https://doi.org/10.1145/3098954.3103161.
