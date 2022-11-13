@@ -52,8 +52,3 @@ The following table includes references related to NFC and RFID.
 ---
 
 
-
-https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-98.pdf
-https://www.asiarfid.com/common-rfid-standards-and-protocols.html
-https://www.iso.org/standard/75672.html
-https://blog.pcisecuritystandards.org/just-published-pci-contactless-payments-on-cots
