@@ -47,5 +47,31 @@ This second source focused more on the practicality of man-in-the-middle attacks
 
 Akter, Sajeda, Tusher Chakraborty, et al. Can You Get into the Middle of Near Field Communication? IEEE Computer Society, 2017, pp. 365–73. www-computer-org.cobalt.champlain.edu, https://doi.org/10.1109/LCN.2017.39.
 
+# Safety/Health Concerns 
+
+## FlipperZero and ACR 122U NFC Tool reader software
+There are two health/safety concerns related to our capstone project. The first concern would be if our flipper device is somehow lost/stolen. Someone with malicious intent could use the other features the flipper zero has which includes unlocking cars, interfering with traffic lights, stealing bank card credentials, copying id card data, creating malicious USBs, work as a universal remote, control infrared controlled air conditioners, install flipper unleashed which has much more powerful hacking capabilities, and do more and many more possibilities. 
+
+The other concern related to computer safety is that one piece of equipment we are using (ACR 122U NFC Tool reader) came with a piece of software. However on virus total this software was flagged as including a trojan virus. This is not ideal and puts our personal computers at risk. 
 
 
+
+### Mitigation
+
+In order to mitigate the probability of our flipper device ending in the wrong hands we will only do testing in our apartment, and when not in use the flipper is kept in very few designated places to reduce the likelihood of being lost. 
+
+To mitigate the possible risks the ACR 122U NFC Tool reader software we will use the software in a VM, and won't be used unless necessary.  
+
+
+
+### Sources
+
+
+
+DarkFlippers. _Flipper Zero Unleased Firmware._ 12 Nov. 2022, https://github.com/DarkFlippers/unleashed-firmware.
+
+This first source is the github for flipper unleashed firmware, this is the firmware which includes more functionality for the flipper. Even though it says to not use they're software for illegal/malicious purposes, someone could still use it for malicious purposes.
+
+This second source is a link to the virus total detection summary of the  ACR 122U NFC Tool reader software. Specifically it detected Trojan.Siggen8.48915.
+
+_VirusTotal._ https://www.virustotal.com/gui/file/96640031e47334f6f96c3df3d407425ae639c16a39263be32d0227d52f9fb75d. Accessed 12 Nov. 2022.
