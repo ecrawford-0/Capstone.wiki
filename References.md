@@ -24,8 +24,8 @@ The following table includes references related to NFC and RFID.
 | 9         |   NFC Payments Attack Defense  |
 | 10        |  Maass, Max, et al. “NFCGate: An NFC Relay Application for Android.” _Proceedings of the 8th ACM Conference on Security & Privacy in Wireless and Mobile Networks_, Association for Computing Machinery, 2015, pp. 1–2. _ACM Digital Library_, https://doi.org/10.1145/2766498.2774984.                                                                                              |
 | 10        |    Information on the Android Research Application "NFCGate"  |
-| 11        | “Mobile Payments in the United States.” _Statista_, 2021, http://www.statista.com/study/11648/mobile-payments-statista-dossier/.                                                                                               |
-| 11        |  Mobile Payment statistics |
+| 11        | PCI Security Standards Council, LLC. Contactless Payments on COTS (CPoCTM) Security and Test Requirements: V1.0. Dec. 2019, https://docs-prv.pcisecuritystandards.org/CPoC/Standard/Contactless_Payments_on_COTS-Security_and_Test_Requirements-v1.0.pdf. |
+| 11        | This document includes security and test requirements for Contactless Payments. This encompasses how NFC is used in contactless payments. It includes requirements any solution must have. |
 | 12        |  Ortiz-Yepes, Diego A. “A Review of Technical Approaches to Realizing Near-Field Communication Mobile Payments.” _IEEE Security & Privacy_, vol. 14, no. 04, July 2016, pp. 54–62. _www-computer-org.cobalt.champlain.edu_, https://doi.org/10.1109/MSP.2016.75.                                                                                              |
 | 12        |    Information on NFC Mobile Payments   |
 | 13        |  Syed, Ahson. _Near Field Communications Handbook_. 1st edition, Auerbach Publications, 2016. _learning-oreilly-com.cobalt.champlain.edu_, https://learning.oreilly.com/library/view/near-field-communications/9781420088151/.                                                                                              |
@@ -42,8 +42,13 @@ The following table includes references related to NFC and RFID.
 | 18        | Lots of technical information on NFC |
 | 19        |  Riyazuddin, Mohammed. _NFC: A Review of the Technology, Applications and Security_. http://www.123seminarsonly.com/Seminar-Reports/023/46910687-Near-Field-Communications-Review.pdf.                           |
 | 19        | overview of nfc and security concerns                             |    
-| 20        |   “RFID Range. What Affects The Distance You Expect RFID To Work Over?” _Wireless Technology Advisor_, https://www.wireless-technology-advisor.com/rfid-range.html. Accessed 7 Nov. 2022.                                                                 |
-| 20        |  information on what impacts the RFID range                                                                 |
+| 20        |   “RFID Range. What Affects The Distance You Expect RFID To Work Over?” _Wireless Technology Advisor_, https://www.wireless-technology-advisor.com/rfid-range.html. Accessed 7 Nov. 2022.     |                                                           
+| 20        |  information on what impacts the RFID range       |
+| 21        | RFID Regulations - How RFID Is Regulated Worldwide. https://rfid4u.com/rfid-regulations/. Accessed 13 Nov. 2022.|                                                       | 21        | This webpage contains regulations on RFID technology |
+| 22        | RFID Standards and Mandates for RFID Projects. https://rfid4u.com/rfid-standards-mandates/. Accessed 13 Nov. 2022. |
+| 22        | This webpage contains standards for RFID technologies. |
+| 23        | Tom, Karygiannis, et al. Guidelines for Securing Radio Frequency Identification (RFID) Systems. US Department of Commerce , Apr. 2007, https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-98.pdf. |
+| 23        | This framework covers guidelines for securing radio frequency identification (RFID) systems that organizations should follow. |
 ---
 
 
