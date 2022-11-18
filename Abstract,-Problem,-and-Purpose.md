@@ -1,5 +1,8 @@
 ## Abstract
+In the contemporary day and age Near field Communication (NFC) and Radio Frequency Identification (RFID) technology are utilized everywhere. Vendors of all sizes across the globe use these technologies to process payments in both virtual and physical environments. As a result of their prevalence, we have concerns with the security and privacy implications of these common transactions. The goal of our capstone is to discover any vulnerabilities with this technology and determine how to mitigate them.
 
-## Problem
+## Problem Statement
+With the ubiquity of NFC and RFID technology, it is important to know the full extend of their security. With the increased  reliance on card-based and tap-to-pay transactions there exists the concern of data integrity. Threat Actors may seek to intercept, steal, or exploit this system for their own gain. Radio-Frequency is not only older, but also even more widely used such as with card access control, keyless entry, and long-range remote interaction. This suggests RF could be more vulnerable and have a wider global interest. 
 
 ## Purpose
+The Purpose of this capstone is to identify the issues, problems, and vulnerabilities with these technologies. We aim to demonstrate trust or lack of trust in such a versatile technology. If we can confirm the former then we can take comfort in their use for now. If we can prove the latter, we hope that our findings can educate and bring awareness to others. 
