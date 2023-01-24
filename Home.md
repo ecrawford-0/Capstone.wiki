@@ -5,7 +5,11 @@ Our mission is to determine the security and associated risks of using Near Fiel
 ## Admin
 ### Kanban Project Board
 - [Kanban](https://github.com/users/ecrawford-0/projects/1)
-### Milestones
+
+### Spring 2023 Sprints
+- [[Sprint 1 landing page]]
+
+### Fall 2022 Milestones
 - [Milestone 1](https://github.com/ecrawford-0/Capstone/milestone/1)
 - [Milestone 2](https://github.com/ecrawford-0/Capstone/milestone/2)
   - [Meeting with Advisor notes](https://github.com/ecrawford-0/Capstone/wiki/Meeting-notes-10-27)
