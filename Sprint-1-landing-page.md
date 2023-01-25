@@ -21,8 +21,9 @@ _These tasks were last updated to this page on 1/24/23_
 - [ ] [Interpret NFC Reader packets](https://github.com/ecrawford-0/Capstone/issues/46)
 - [ ] [Capture RFID Reader packets](https://github.com/ecrawford-0/Capstone/issues/7)
 - [ ] [Interpret RFID Reader packets](https://github.com/ecrawford-0/Capstone/issues/50)
+- [ ] [Determine if data can be caught by Wireshark](https://github.com/ecrawford-0/Capstone/issues/52)
 
-_A more up-to-date list of the tasks are located [here](https://github.com/users/ecrawford-0/projects/8/views/1) under the sprint 1 column of our kanban board. Discrete tasks are located at the bottom and are in a section separated by a card called "ℹ ======= Discrete Tasks ======= ℹ". Each task will have a task called "Technical task"._  
+_The most up-to-date list of the tasks are located [here](https://github.com/users/ecrawford-0/projects/8/views/1) under the sprint 1 column of our kanban board. Discrete tasks are located at the bottom and are in a section separated by a card called "ℹ ======= Discrete Tasks ======= ℹ". Each task will have a task called "Technical task"._  
 
 
 [◀️ 🏠](https://github.com/ecrawford-0/Capstone/wiki/)
