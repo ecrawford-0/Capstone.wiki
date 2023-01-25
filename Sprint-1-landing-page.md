@@ -25,5 +25,3 @@ _These tasks were last updated to this page on 1/24/23_
 
 _The most up-to-date list of the tasks are located [here](https://github.com/users/ecrawford-0/projects/8/views/1) under the sprint 1 column of our kanban board. Discrete tasks are located at the bottom and are in a section separated by a card called "ℹ ======= Discrete Tasks ======= ℹ". Each task will have a task called "Technical task"._  
 
-
-[◀️ 🏠](https://github.com/ecrawford-0/Capstone/wiki/)
