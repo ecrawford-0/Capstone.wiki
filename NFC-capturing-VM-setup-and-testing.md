@@ -33,4 +33,7 @@ The wireshark traffic shows the commands run and the response. The screenshot be
 ![image](https://user-images.githubusercontent.com/61421800/215281818-ca54c5f4-5552-4c49-9767-e0cf2289faac.png)
 
 
+When running wireshark and the nfc tools software, it appears that wireshark will capture the nfc card's UID, but it doesn't appear to capture other details.
+
+![image](https://user-images.githubusercontent.com/61421800/215282371-a5cf51f0-6a35-4520-a893-13d04b2430f9.png)
 
