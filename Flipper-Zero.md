@@ -68,6 +68,17 @@ The Flipper Mobile App is used a companion to the Flipper. It can be used to man
 
 <img width="775" alt="image" src="https://user-images.githubusercontent.com/59936853/215277075-0a61eae7-ff77-4dd9-86a0-6794d0cb11f2.png">
 
+### Analyzing raw RFID
+1. On the Flipper: Turn Debug "ON" in Settings->System
+2. Navigate to 125 kHz RFID->Extra Actions->Read RAW RFID data
+3. Create a name for the file and follow the instructions on screen
+4. Open PuTTY connection to Flipper following the guide above
+5. Locate the raw rfid file with this command: `storage list /ext/lfrfid`
+6. Analyze the raw RFID file with this command: `rfid raw_analyze /ext/lfrfid/your_filename_here`
+
+<img width="616" alt="image" src="https://user-images.githubusercontent.com/59936853/215278369-708f8322-4404-49ca-9203-aa548be3c243.png">
+
+
 
 ## Research/References
 
