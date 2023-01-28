@@ -55,6 +55,19 @@ The Flipper Mobile App is used a companion to the Flipper. It can be used to man
 
 <img width="750" alt="image" src="https://user-images.githubusercontent.com/59936853/200706619-7e293900-a649-40ec-b203-c26f4f0c91ab.png">
 
+## Connecting to the Flipper CLI
+1. Connect Flipper to computer with a USB-C to USB cable.
+2. Locate the port that Flipper Zero is connected to in Device Manager (Default is COM3)
+3. Using Putty, connect to COM3
+
+<img width="709" alt="image" src="https://user-images.githubusercontent.com/59936853/215277046-5bc2c54f-76bd-4c5f-ad96-97bb8edb0d52.png">
+
+
+4. Use "help" to see a list of commands
+
+
+<img width="775" alt="image" src="https://user-images.githubusercontent.com/59936853/215277075-0a61eae7-ff77-4dd9-86a0-6794d0cb11f2.png">
+
 
 ## Research/References
 
