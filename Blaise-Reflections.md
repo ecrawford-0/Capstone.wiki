@@ -1,7 +1,7 @@
 ## Week 2 
 * Summary of accomplishments, tasks worked on, tasks completed
   *  This week I figured out how I can analyze the raw RFID data of an RFID read
-  *  Flipper Zero can be interfaced with through the COM3 port using PuTTY
+  *  Flipper Zero can be interfaced with through the COM3 port using PuTTY, [read more on the Flipper Zero wiki page](https://github.com/ecrawford-0/Capstone/wiki/Flipper-Zero#connecting-to-the-flipper-cli)
 * Issues encountered and how you addressed them
   * The biggest issue this was determining how I could view the raw data. My first thought was to run a USB interface capture on Wireshark and plug-in the flipper. This was getting me nowhere, so I did some digging on the Flipper Forums and discovered that Flipper had a Cli and a Debug mode for this purpose.
 * Skills acquired or strengthened and lessons learned
