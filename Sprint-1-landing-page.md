@@ -13,13 +13,13 @@ We would like to accomplish the following from this sprint
 - use wireshark to see how the NFC and RFID traffic looks like in real-time
 
 ## Discrete Tasks 
-_These tasks were last updated to this page on 1/24/23_
+_These tasks were last updated to this page on 1/28/23_
 
 - [x] [Finish setting up NFC reading virtual environment](https://github.com/ecrawford-0/Capstone/issues/47)
-- [ ] [Figure out how to run nfc tools and wireshark at the same time](https://github.com/ecrawford-0/Capstone/issues/49)
-- [ ] [Capture NFC Reader packets](https://github.com/ecrawford-0/Capstone/issues/6)
+- [x] [Figure out how to run nfc tools and wireshark at the same time](https://github.com/ecrawford-0/Capstone/issues/49)
+- [x] [Capture NFC Reader packets](https://github.com/ecrawford-0/Capstone/issues/6)
 - [ ] [Interpret NFC Reader packets](https://github.com/ecrawford-0/Capstone/issues/46)
-- [ ] [Capture RFID Reader packets](https://github.com/ecrawford-0/Capstone/issues/7)
+- [x] [Capture RFID Reader packets](https://github.com/ecrawford-0/Capstone/issues/7)
 - [ ] [Interpret RFID Reader packets](https://github.com/ecrawford-0/Capstone/issues/50)
 - [ ] [Determine if data can be caught by Wireshark](https://github.com/ecrawford-0/Capstone/issues/52)
 
