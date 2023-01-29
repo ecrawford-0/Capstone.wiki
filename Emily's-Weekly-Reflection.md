@@ -1,4 +1,4 @@
-## Week 2 1/28
+## Week 2 
 
 ### Summary of accomplishments, tasks worked on, tasks completed
  This week I worked on setting up a windows vm to run all the nfc and network traffic capturing. I also explored a different software called nfc tools for reading nfc card data. I was able to this software to test writing, deleting, data and even resetting password. I was able to use wireshark to read nfc traffic from the reader and could even see what commands it runs. 
