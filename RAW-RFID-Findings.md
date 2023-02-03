@@ -17,11 +17,3 @@
 
 <img width="616" alt="image" src="https://user-images.githubusercontent.com/59936853/215278811-1edbf500-01f2-496a-b89a-279ac723669e.png">
 
-### ID Card RAW RFID PSK
-
-<img width="560" alt="image" src="https://user-images.githubusercontent.com/59936853/215278843-98fbe883-54c4-459e-98d9-2cfed6b9444c.png">
-
-<img width="575" alt="image" src="https://user-images.githubusercontent.com/59936853/215278858-98c2e784-e683-440d-9bda-4a3875289960.png">
-
-
-
