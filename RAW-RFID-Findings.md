@@ -1,3 +1,6 @@
+## Interpretation
+These numbers could be Smart card application protocol data units (APDUs). These are used to send commands from the reader and the card. 
+
 ## Raw Data
 ### Generic Raw RFID ASK 
 
@@ -17,6 +20,3 @@
 <img width="557" alt="image" src="https://user-images.githubusercontent.com/59936853/215278799-f75996d2-e0ac-4c51-b120-1253150fa999.png">
 
 <img width="616" alt="image" src="https://user-images.githubusercontent.com/59936853/215278811-1edbf500-01f2-496a-b89a-279ac723669e.png">
-
-## Interpretation
-These numbers could be Smart card application protocol data units (APDUs). These are used to send commands from the reader and the card. 
