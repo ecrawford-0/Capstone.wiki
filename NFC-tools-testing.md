@@ -98,7 +98,7 @@ Then after the binary blocks are all updated, it will read the binary blocks. Th
 
 ![image](https://user-images.githubusercontent.com/61421800/216782576-cbe37175-e4f9-4edf-b55f-ab4c677fbafe.png)
 
-### Erasing 
+### Erasing and formatting 
 When erasing everything on the card, it will send the update binary blocks command and then read the binary blocks again
 
 ![image](https://user-images.githubusercontent.com/61421800/216783909-c2d2e062-524c-401b-b389-c275ba304fb3.png)
@@ -115,8 +115,26 @@ I've noticed to completely get rid of data I need to format it. When the card is
 
 ![image](https://user-images.githubusercontent.com/61421800/216785593-af33d6e0-4665-488c-9e06-b4c636856cc2.png)
 
- 
+### setting/removing a password 
 
+![2023-02-04_14-37-53_AdobeExpress](https://user-images.githubusercontent.com/61421800/216787086-f6fcddb7-74e3-4ab4-a220-9d3adb35d234.gif)
+
+
+When setting a password an entirely different protocol is used which is `PN532`. It seems to ask for the FirmwareVersion
+
+![image](https://user-images.githubusercontent.com/61421800/216786972-d79b438d-7c16-43c9-bb4c-0830d6f1c148.png)
+
+Then the reader will respond 
+
+![image](https://user-images.githubusercontent.com/61421800/216786996-1fda3436-956b-443f-8374-cfa604b9d59e.png)
+
+Then the binary blocks are updated and read.  
+
+When removing the password it uses the `PN532` protocol again. This time It runs a command InCommunicateThru. After the binary blocks are updated 
+
+![image](https://user-images.githubusercontent.com/61421800/216787131-004fec73-6f96-49eb-b6ba-d3b2eba10df4.png)
+
+![image](https://user-images.githubusercontent.com/61421800/216787143-83fb45e5-385b-4056-a614-2e94c0fca9da.png)
 
 
 
