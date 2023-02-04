@@ -68,3 +68,56 @@ In order to write information to the card again the password needs to be removed
 
  
 ![image](https://user-images.githubusercontent.com/61421800/215290345-ef8044bc-d169-42df-aa9d-00d49ea8597a.png)
+
+## Wireshark and NFC tools
+
+### Writing text
+I want to test if its possible to capture any commands or data changes done with the NFC tools on wireshark 
+
+I tried to write a link and some text to the card, when I submitted the write, it send updates the binary blocks and then reads them. 
+
+![nfctools - Made with Clipchamp](https://user-images.githubusercontent.com/61421800/216781271-2dbfa5ba-ad0f-419b-a2b5-9b27701fbbaa.gif)
+
+Checking the command to update binary blocks, there does seem data was written 
+
+![image](https://user-images.githubusercontent.com/61421800/216781986-75939146-7ae6-4f99-8a29-1fca3834fbad.png)
+
+Checking further with a different word `egg`
+
+When the word is written, it almost looks as if the command was split into two packets. First it defines the type of data, in this case it is `T` for text. Then it defines the language which is `en` for english. Finally the payload is `eggs`.  
+
+![image](https://user-images.githubusercontent.com/61421800/216782332-d1a0cc47-8e92-4fe1-b654-6f3846c71023.png)
+
+![image](https://user-images.githubusercontent.com/61421800/216782351-b6f435d9-6f98-4963-b16d-5d8ab10f215a.png)
+
+I also checked with the NFC tools and it matches 
+
+![image](https://user-images.githubusercontent.com/61421800/216782526-28f99bdb-4674-4847-b0fb-f2e1f5002947.png)
+
+Then after the binary blocks are all updated, it will read the binary blocks. The packet shows it reading the word too 
+
+![image](https://user-images.githubusercontent.com/61421800/216782576-cbe37175-e4f9-4edf-b55f-ab4c677fbafe.png)
+
+### Erasing 
+When erasing everything on the card, it will send the update binary blocks command and then read the binary blocks again
+
+![image](https://user-images.githubusercontent.com/61421800/216783909-c2d2e062-524c-401b-b389-c275ba304fb3.png)
+
+However when it is reading the binary blocks, it will still be able to read some of the data that was supposedly erased 
+
+![image](https://user-images.githubusercontent.com/61421800/216784032-1477190d-4a30-47e7-8eda-0bc19a88cea0.png)
+
+NFC tools shows how the information is still present in some way via the write tab.
+
+![image](https://user-images.githubusercontent.com/61421800/216785440-b249b860-2281-4d8c-8ed2-7a0c2b84ce09.png)
+
+I've noticed to completely get rid of data I need to format it. When the card is formatted, there are noticeably more update binary block commands.
+
+![image](https://user-images.githubusercontent.com/61421800/216785593-af33d6e0-4665-488c-9e06-b4c636856cc2.png)
+
+ 
+
+
+
+
+
