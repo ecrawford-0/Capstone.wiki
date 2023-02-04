@@ -1,6 +1,8 @@
 ## Interpretation
 These numbers could be Smart card application protocol data units (APDUs). These are used to send commands from the reader and the card. 
 
+https://docs.yubico.com/yesdk/users-manual/yubikey-reference/apdu.html
+
 ## Raw Data
 ### Generic Raw RFID ASK 
 
