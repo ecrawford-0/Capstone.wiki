@@ -1,9 +1,15 @@
 ## Interpretation
+### APDUs
 These numbers could be Smart card application protocol data units (APDUs). These are used to send commands from the reader and the card. 
 
 Read More:
 https://docs.yubico.com/yesdk/users-manual/yubikey-reference/apdu.html
 https://www.blackhat.com/presentations/bh-usa-08/Buetler/BH_US_08_Buetler_SmartCard_APDU_Analysis_V1_0_2.pdf
+
+### Forum Responses
+Responses from the Flipper Zero community on what the numbers mean
+<img width="580" alt="image" src="https://user-images.githubusercontent.com/59936853/216835732-62632d17-289b-4bd8-87c8-56770dfb2dd5.png">
+
 
 ## Raw Data
 ### Generic Raw RFID ASK 
