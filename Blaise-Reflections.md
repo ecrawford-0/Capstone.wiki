@@ -1,5 +1,5 @@
 ## Sprint 1
-### Week 1 1/22/23 - 1/29/23
+### Week 1 : 1/22/23 - 1/29/23
 * Summary of accomplishments, tasks worked on, tasks completed
   *  This week I figured out how I can analyze the raw RFID data of an RFID read
   *  Flipper Zero can be interfaced with through the COM3 port using PuTTY, [read more on the Flipper Zero wiki page](https://github.com/ecrawford-0/Capstone/wiki/Flipper-Zero#connecting-to-the-flipper-cli)
@@ -13,7 +13,7 @@
   * For next week, I'm also curios to know if I can still use a Wireshark-equivalent for the Serial COM3 port just to see if there is anything of note going on with that interaction.
   * I will do some more research this weekend on PSK and ASK, as this is a dense topic I am slowly understanding
 
-### Week 2 1/30/23-2/5/23
+### Week 2 : 1/30/23-2/5/23
 * Summary of accomplishments, tasks worked on, tasks completed
   * Tasks worked on/completed this week include
     * Determining if Wireshark or a similar monitoring software can gain further insight into RFID data analysis
@@ -27,7 +27,7 @@
 * Thoughts/ideas that may impact the next week of work on your Capstone
   * The next sprint is all about data interception and threat actor scenarios. The findings from this week rules out using a 3rd party monitoring software to intercept any incoming data. Instead interception will fall upon the Flipper.
 
-### Week 3 2/6/23-2/12/23
+### Week 3 : 2/6/23-2/12/23
 * Summary of accomplishments, tasks worked on, tasks completed
 * Issues encountered and how you addressed them
 * Skills acquired or strengthened and lessons learned
