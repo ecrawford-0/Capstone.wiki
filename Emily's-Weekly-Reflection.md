@@ -1,3 +1,19 @@
+## Week 3 
+
+### Summary of accomplishments, tasks worked on, tasks completed
+The biggest accomplishment for this sprint was that I able to read the packets and data changes made to nfc cards via the nfc tools and wireshark. I mainly worked and finished the [Capture NFC Reader packets when changing card details](https://github.com/users/ecrawford-0/projects/8/views/1?pane=issue&itemId=19119003) task. I also finished the [Interpret NFC reader packets task too](https://github.com/users/ecrawford-0/projects/8/views/1?pane=issue&itemId=18699677).  
+
+### Issues encountered and how you addressed them
+I had general issues with just trying to interpret the NFC data in wireshark. Especially trying to understand how commands were sent through, and how data looked. I addressed them by comparing data in wireshark to data from the nfc tools software and was able to figure out how data was represented. 
+
+### Skills acquired or strengthened and lessons learned
+ It was big that I was able to see how actual commands/functions via the nfc tools can be read by wireshark. 
+
+### Thoughts/ideas that may impact the next week of work on your Capstone
+I was planning on cleaning the wiki up for the demo. For the next sprint I was going to maybe think of seeing how my different bank cards are read by the ACR 122. 
+
+***
+
 ## Week 2 
 
 ### Summary of accomplishments, tasks worked on, tasks completed
@@ -14,3 +30,7 @@ I was able to research and find a way to start interpreting nfc data and command
 ### Thoughts/ideas that may impact the next week of work on your Capstone
 
 I was thinking for next week I would want to double down on trying to interpret nfc data and commands. I also wanted to compare what kind of information the flipper can read from an nfc card compared to wireshark or nfc tools. I also wanted to see if writing to the nfc card is captured by wireshark or not too. 
+
+
+
+
