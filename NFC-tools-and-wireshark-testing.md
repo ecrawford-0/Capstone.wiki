@@ -1,6 +1,6 @@
 ## Introduction 
 
-The following will document the 
+The following will document the process of capturing NFC reader data and how writing to a card impacts this. 
 
 
 ## Capturing the baseline
