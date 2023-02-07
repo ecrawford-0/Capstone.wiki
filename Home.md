@@ -33,9 +33,14 @@ The following topics are broken down by whether a page was on planning, research
 ### 🔎 Field Testing 🔎 
 - [Methodology and Procedures](https://github.com/ecrawford-0/Capstone/wiki/Methodology-and-Procedures)
 - [[Flipper Zero]]
-- [[Basic RFID Range Testing]]
-- [[Basic NFC Range Testing]]
-- [[RFID Defense Testing]]
-- [RFID Raw Analysis](https://github.com/ecrawford-0/Capstone/wiki/RAW-RFID-Findings)
-- [[Car Fob Testing]]
+- #### ==== NFC Tests ====
+   - [[Basic NFC Range Testing]]
+   - [[NFC capturing VM setup]]
+   - [[NFC tools software general testing]]
+   - [[NFC tools and wireshark testing]]
+- #### ==== RFID Tests ====
+   - [[Basic RFID Range Testing]]
+   - [[RFID Defense Testing]]
+   - [RFID Raw Analysis](https://github.com/ecrawford-0/Capstone/wiki/RAW-RFID-Findings)
+   - [[Car Fob Testing]]
 
