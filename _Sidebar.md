@@ -4,7 +4,6 @@
 - [ Mindmap and Topic Decomposition ](https://github.com/ecrawford-0/Capstone/wiki/Mindmap-and-Topic-Decomposition)
 - [ Backup Disaster Recovery Planning ](https://github.com/ecrawford-0/Capstone/wiki/Backup-Disaster-Recovery-Planning)
 - [ Required Hardware ](https://github.com/ecrawford-0/Capstone/wiki/Required-Hardware)
-
 ### 🔬 Research 🔬 
 - [ NFC Overview ](https://github.com/ecrawford-0/Capstone/wiki/NFC-Overview)
 - [ RFID Overview ](https://github.com/ecrawford-0/Capstone/wiki/RFID-Overview)
@@ -16,6 +15,13 @@
 ### 🔎 Field Testing 🔎 
 - [Methodology and Procedures](https://github.com/ecrawford-0/Capstone/wiki/Methodology-and-Procedures)
 - [[Flipper Zero]]
-- [[Basic RFID Range Testing]]
-- [[Basic NFC Range Testing]]
-- [[RFID Defense Testing]]
+- #### ==== NFC Tests ====
+   - [[Basic NFC Range Testing]]
+   - [[NFC capturing VM setup]]
+   - [[NFC tools software general testing]]
+   - [[NFC tools and wireshark testing]]
+- #### ==== RFID Tests ====
+   - [[Basic RFID Range Testing]]
+   - [[RFID Defense Testing]]
+   - [RFID Raw Analysis](https://github.com/ecrawford-0/Capstone/wiki/RAW-RFID-Findings)
+   - [[Car Fob Testing]]
