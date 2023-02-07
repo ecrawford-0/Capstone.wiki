@@ -6,6 +6,8 @@ Our mission is to determine the security and associated risks of using Near Fiel
 
 ### Spring 2023 Sprints
 - [Kanban Project Board](https://github.com/users/ecrawford-0/projects/8/views/1)
+   - [Blaise's Weekly Reflections](https://github.com/ecrawford-0/Capstone/wiki/Blaise-Reflections)
+   - [Emily's Weekly Reflections](https://github.com/ecrawford-0/Capstone/wiki/Emily's-Weekly-Reflection)
 - [[Sprint 1 landing page]]
 
 ### Fall 2022 work 
