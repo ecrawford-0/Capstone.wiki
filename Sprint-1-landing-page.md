@@ -80,6 +80,8 @@ The next task was related to simply being able to understand and analyze the NFC
 **Associated Discrete task issue**
 - [Interpret NFC Reader packets](https://github.com/ecrawford-0/Capstone/issues/46)
 
+***
+
 ### RFID related tasks 
 The first tasks worked on was capturing RFID packets. The purpose of this tasks was to understand what the raw RFID data looks like before being converted into human readable format. Flipper Zero debug mode allows for the raw analysis of RFID data. This can be viewed from the cli when connected via Serial COM3. 
 
