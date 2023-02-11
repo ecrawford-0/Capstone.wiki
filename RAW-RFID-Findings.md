@@ -1,3 +1,6 @@
+## Background Information  
+Using the method outlined in the [Flipper Zero page](https://github.com/ecrawford-0/Capstone/wiki/Flipper-Zero#analyzing-raw-rfid), two different RFID cards were analyzed RAW. The data that was uncovered is shown below in the [Raw Data](https://github.com/ecrawford-0/Capstone/wiki/RAW-RFID-Findings#raw-data) section. Interpretation of this data required further research; two possible explanations are listed below in the [Interpretation](https://github.com/ecrawford-0/Capstone/wiki/RAW-RFID-Findings#interpretation) section.
+
 ## Interpretation
 ### APDUs
 These numbers could be Smart card application protocol data units (APDUs). These are used to send commands from the reader and the card. 
@@ -7,8 +10,11 @@ https://docs.yubico.com/yesdk/users-manual/yubikey-reference/apdu.html
 https://www.blackhat.com/presentations/bh-usa-08/Buetler/BH_US_08_Buetler_SmartCard_APDU_Analysis_V1_0_2.pdf
 
 ### Forum Responses
-Responses from the Flipper Zero community on what the numbers mean
+A Flipper Zero forum post was created to ask the community and developers for insight. Only individual responded, they believe the numbers are related to signal timing.
+
 <img width="580" alt="image" src="https://user-images.githubusercontent.com/59936853/216835732-62632d17-289b-4bd8-87c8-56770dfb2dd5.png">
+
+In other words: This could be measurements of the signal turning on and off in milliseconds. This would then be translated into Binary and then converted into a Hex ID.
 
 
 ## Raw Data
