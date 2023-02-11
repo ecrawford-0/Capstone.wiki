@@ -5,7 +5,7 @@ The following will document relevant information about sprint 1.
 ## Deliverable Statement 
 The purpose of this sprint is to develop a way to read and meaningfully interpret RFID and NFC traffic/logs  
 
-## Objectives and Outcomes
+## Objectives
 We would like to accomplish the following from this sprint 
 - Setup an environment including necessary software  with the capability to read RFID and NFC traffic 
 - Read NFC and RFID traffic/logs 
