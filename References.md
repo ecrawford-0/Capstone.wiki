@@ -53,7 +53,7 @@ The following table includes references related to NFC and RFID.
 | 24        | Used tutorial on how to read NFC packets in wireshark | 
 | 25        | APDUs. https://docs.yubico.com/yesdk/users-manual/yubikey-reference/apdu.html. Accessed 11 Feb. 2023. |
 | 25        | This reference explains Application Protocol Data Unit (APDU) |
-| 26        | Buetler, Ivan. Smart Card APDU Analysis. https://www.blackhat.com/presentations/bh-usa-08/Buetler/BH_US_08_Buetler_SmartCard_APDU_Analysis_V1_0_2.pdf. Las Vegas. |
+| 26        | Buetler, Ivan. Smart Card APDU Analysis. https://www.blackhat.com/presentations/bh-usa-08/Buetler/BH_US_08_Buetler_SmartCard_APDU_Analysis_V1_0_2.pdf. Black Hat Briefings 2008, Las Vegas. |
 | 26        | Presentation slides on a briefing of Smart Card APDU hacking and security |
 
 ---
