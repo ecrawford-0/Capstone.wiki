@@ -49,6 +49,8 @@ The following table includes references related to NFC and RFID.
 | 22        | This webpage contains standards for RFID technologies. |
 | 23        | Tom, Karygiannis, et al. Guidelines for Securing Radio Frequency Identification (RFID) Systems. US Department of Commerce , Apr. 2007, https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-98.pdf. |
 | 23        | This framework covers guidelines for securing radio frequency identification (RFID) systems that organizations should follow. |
+| 24        | “NFC Fun with Python.” _Sigsec_, 1 Apr. 2019, https://blog.sigsec.net/posts/2019/04/nfc-fun-with-python.html. |                                                                                                                             
+| 24        | Used tutorial on how to read NFC packets in wireshark | 
 ---
 
 
