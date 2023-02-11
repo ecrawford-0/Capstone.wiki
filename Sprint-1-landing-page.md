@@ -44,22 +44,41 @@ The first task worked on was to create a virtual environment for testing and cap
 **Associated wiki pages** 
 - [NFC Capturing VM setup](https://github.com/ecrawford-0/Capstone/wiki/NFC-capturing-VM-setup)
 
+The next task was testing to see if it was possible to capture packets from the NFC reader on wireshark. It was integral to know it was possible so we could develop a baseline which we could compare against testing in later sprints. Luckily it was possible to capture packets and decode information from the packets in wireshark.
+
+**Associated Discrete task issue**
+- [Capture NFC Reader packets](https://github.com/ecrawford-0/Capstone/issues/6)
+
+**Associated wiki pages**
+- [Capturing the baseline](https://github.com/ecrawford-0/Capstone/wiki/NFC-tools-and-wireshark-testing#capturing-the-baseline)
+
 
 The next task was installing other 3rd party software for working with the NFC cards. The first software that was going to be used didn't work on the virtual environment due to the age of the software. So a different software called NFC tools was downloaded and installed to the virtual environment instead. Testing was performed with this software to see what it could do and any limitations it had. 
 
 **Associated Discrete task issue**
-- [wiki page related to task]() 
+- [General NFC tools testing](https://github.com/ecrawford-0/Capstone/issues/54) 
 
 **Associated wiki page**
-- 
+- [NFC tools and software general testing](https://github.com/ecrawford-0/Capstone/wiki/NFC-tools-software-general-testing)
 
 
+The next task there was an issue with wireshark and NFC tools not working at the same time. Luckily this issue was only temporary, it was possible the vmware tools update, or computer restart fixed this small issue. 
 
+**Associated Discrete task issue**
+-  [Figure out how to run nfc tools and wireshark at the same time](https://github.com/ecrawford-0/Capstone/issues/49)
 
+For the next task relates to seeing what happens in wireshark when a NFC card's details are changed using the NFC tools. The purpose was to see if it was possible to see the data being changed real-time and what the traffic looked like. 
 
+**Associated Discrete task issue**
+- [Capture NFC Reader packets when changing card details](https://github.com/ecrawford-0/Capstone/issues/53)
 
+**Associated wiki pages**
+- [Wireshark and NFC tools](https://github.com/ecrawford-0/Capstone/wiki/NFC-tools-and-wireshark-testing#wireshark-and-nfc-tools)
 
+The next task was related to simply being able to understand and analyze the NFC packets. This task was essentially broken up into the previous tasks. Since we could successfully capture, decode, and analyze the data in realtime and see how the card changes this task was marked as complete.  
 
+**Associated Discrete task issue**
+- [Interpret NFC Reader packets](https://github.com/ecrawford-0/Capstone/issues/46)
 
 ### RFID related tasks 
 The first tasks worked on was capturing RFID packets. The purpose of this tasks was to understand what the raw RFID data looks like before being converted into human readable format. Flipper Zero debug mode allows for the raw analysis of RFID data. This can be viewed from the cli when connected via Serial COM3. 
