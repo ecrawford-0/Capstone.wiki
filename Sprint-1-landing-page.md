@@ -62,8 +62,27 @@ The next task was installing other 3rd party software for working with the NFC c
 
 
 ### RFID related tasks 
+The first tasks worked on was capturing RFID packets. The purpose of this tasks was to understand what the raw RFID data looks like before being converted into human readable format. Flipper Zero debug mode allows for the raw analysis of RFID data. This can be viewed from the cli when connected via Serial COM3. 
 
- 
+**Associated Discrete task issue**
+- [Capture RFID Reader packets](https://github.com/ecrawford-0/Capstone/issues/7)
+
+**Associated wiki page**
+- [Documentation on setting up raw RFID analysis](https://github.com/ecrawford-0/Capstone/wiki/Flipper-Zero#analyzing-raw-rfid) 
+
+The next task was to determine if this data could be analyzed by a 3rd party software such as Wireshark. Wireshark bore no fruits. Device Monitoring Studio was also tested, however, this mainly showed a running log of the commands sent to the Flipper. The data that was logged from the Flipper was encoded and unusable.
+
+**Associated Discrete task issue**
+- [Determine if RFID data can be caught by Wireshark](https://github.com/ecrawford-0/Capstone/issues/52)
+
+The last task was to interpret the raw RFID data that was collected in the first task.
+
+**Associated Discrete task issue**
+- [Interpret RFID Reader packets](https://github.com/ecrawford-0/Capstone/issues/50)
+
+**Associated wiki page**
+- [Raw RFID Analysis](https://github.com/ecrawford-0/Capstone/wiki/RAW-RFID-Findings#background-information)
+
 ## Outcomes 
 
 ## Links to Weekly Reflections
