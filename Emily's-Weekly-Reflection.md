@@ -1,3 +1,18 @@
+## Week 4
+
+### Summary of accomplishments, tasks worked on, tasks completed
+
+For this week it was mainly focused on wrapping up everything. I was able finish the technical tasks I wanted to cover last sprint, so I mainly just prettied up the github page and recorded the demo video. 
+
+### Issues encountered and how you addressed them
+
+Since I worked on no technical tasks this week, I didn't run into any issues. 
+### Skills acquired or strengthened and lessons learned
+
+### Thoughts/ideas that may impact the next week of work on your Capstone
+
+
+
 ## Week 3 
 
 ### Summary of accomplishments, tasks worked on, tasks completed
