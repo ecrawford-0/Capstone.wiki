@@ -104,7 +104,9 @@ The last task was to interpret the raw RFID data that was collected in the first
 **Associated wiki page**
 - [Raw RFID Analysis](https://github.com/ecrawford-0/Capstone/wiki/RAW-RFID-Findings#background-information)
 
+## Outcome
 
+For this sprint it was fairly successful. We found out that we will need to use the Flipper zero device to intercept RFID data. Additionally when analyzing raw RFID traffic from the flipper, it is not in a human readable format. For the NFC testing there were several revelations made. We found out that not only is it possible to capture NFC card reader data with wireshark, but it is also possible to see how the card data is changed and updated in wireshark too. With the research and testing done, we are able to move onto the next sprint with a good foundation and baseline to compare against. 
 
 ## Links to Weekly Reflections
 
