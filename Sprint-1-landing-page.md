@@ -102,7 +102,7 @@ The last task was to interpret the raw RFID data that was collected in the first
 **Associated wiki page**
 - [Raw RFID Analysis](https://github.com/ecrawford-0/Capstone/wiki/RAW-RFID-Findings#background-information)
 
-## Outcomes 
+
 
 ## Links to Weekly Reflections
 
