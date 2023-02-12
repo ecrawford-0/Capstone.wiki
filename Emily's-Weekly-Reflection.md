@@ -2,14 +2,18 @@
 
 ### Summary of accomplishments, tasks worked on, tasks completed
 
-For this week it was mainly focused on wrapping up everything. I was able finish the technical tasks I wanted to cover last sprint, so I mainly just prettied up the github page and recorded the demo video. 
+For this week it was mainly focused on wrapping up everything. I was able finish the technical tasks I wanted to cover last week, so I mainly just prettied up the github page and recorded the demo video. I also started to add some technical tasks for next sprint. 
 
 ### Issues encountered and how you addressed them
 
 Since I worked on no technical tasks this week, I didn't run into any issues. 
+
 ### Skills acquired or strengthened and lessons learned
+The only skill I might have strengthened was organizing github wiki/project board since that was the main task I did.
 
 ### Thoughts/ideas that may impact the next week of work on your Capstone
+
+I started to further define a few technical tasks such as Create/Define Environment for compromised point of sales terminal simulation and Attempt MITM attack with Flipper Zero and apple pay. 
 
 
 
