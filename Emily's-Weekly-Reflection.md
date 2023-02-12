@@ -16,6 +16,8 @@ The only skill I might have strengthened was organizing github wiki/project boar
 I started to further define a few technical tasks such as Create/Define Environment for compromised point of sales terminal simulation and Attempt MITM attack with Flipper Zero and apple pay. 
 
 
+***
+
 
 ## Week 3 
 
