@@ -6,6 +6,10 @@ The purpose of this sprint is to test the feasibility of interception style atta
 
 ## Objectives
 
+- Create repeatable attack simulation framework for our simulations.
+- Create feasible attack simulations on both NFC and RFID. 
+- Prove/disprove feasibility of certain attacks against NFC and RFID.
+ 
 ## Discrete Tasks 
 
 ## Links to Weekly Reflections 
