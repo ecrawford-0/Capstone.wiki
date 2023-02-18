@@ -39,3 +39,15 @@
 
 ## Sprint 2
 
+### Week 5 : 2/13 - 2/29
+* Summary of accomplishments, tasks worked on, tasks completed 
+  * The tasks I was going to work on were preparations for two threat actor scenarios: Relay Attack and RFID Door unlock.
+  * What I ended up working on was determining the vulnerabilities of RFID. 
+* Issues encountered and how you addressed them
+  * Upon attempting to create the threat actor scenarios, I realize it was not feasible, at least wit the technology at hand. As previously discovered, low-frequency RFID is not something easily intercepted. I attempted different methods of _covertly_ scanning my ID card and thinking of situations where a threat actor read the card.
+  * What I decided to do instead was pivot the scope of this spring to focus on vulnerabilities instead. While I am unable to intercept the RFID signal when unlocking my door, I am able to emulate and clone the ID. (Please note I did not and will not clone my ID). This is a vulnerability by the reader, as it has no way to differ an id card from a relay device. Unlike the car in earlier testing.
+* Skills acquired or strengthened and lessons learned
+  * I further developed my ability to pivot and realizing when I am in too deep.
+  * Found out that ChatGPT can be used as a better search engine than Google when troubleshooting very specific issues.
+* Thoughts/ideas that may impact the next week of work on your Capstone
+  * I would like to be able to clone an RFID card to a new card and then cut the new card in half to see how the data changes. However, I would need to find an ethical way to do this. It would be unethical for me to try this with my school ID. 
