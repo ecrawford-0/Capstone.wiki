@@ -35,4 +35,4 @@ In other words: This could be measurements of the signal turning on and off in m
 
 <img width="557" alt="image" src="https://user-images.githubusercontent.com/59936853/215278799-f75996d2-e0ac-4c51-b120-1253150fa999.png">
 
-<img width="616" alt="image" src="https://user-images.githubusercontent.com/59936853/215278811-1edbf500-01f2-496a-b89a-279ac723669e.png">
+<img width="616" alt="215278811-1edbf500-01f2-496a-b89a-279ac723669e" src="https://user-images.githubusercontent.com/59936853/219882558-407e7075-8b3a-487b-9214-37828e07ed5d.png">
