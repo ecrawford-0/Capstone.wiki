@@ -1,3 +1,21 @@
+## Week 5
+
+### Summary of accomplishments, tasks worked on, tasks completed
+
+I worked on the prep task for [threat actor scenario - MITM attack with Flipper Zero and apple pay](https://github.com/ecrawford-0/Capstone/issues/56), and I created and finished a new task called [Threat Actor Scenario Prep - Emulating bank card and making a purchase using nfc](https://github.com/ecrawford-0/Capstone/issues/65). I also did some preliminary work and testing for [Threat Actor Scenario Prep - compromised point of sales terminal](https://github.com/ecrawford-0/Capstone/issues/57)
+
+### Issues encountered and how you addressed them
+
+While working on the prep task for [threat actor scenario - MITM attack with Flipper Zero and apple pay](https://github.com/ecrawford-0/Capstone/issues/56), I realized that it couldn't be done since how we would use apple pay, we wouldn't use nfc. So I had to scrap that task and scenario although. I created the scenario for seeing if I could emulate a bank card to make a purchase using nfc.
+ 
+### Skills acquired or strengthened and lessons learned
+
+I learned how to pivot when my current scenario isn't working. This was also the first time I tried to use chatGPT as a better google, and troubleshooting aid and for brainstorming when I got stuck. I also learned that this sprint may very well 
+
+### Thoughts/ideas that may impact the next week of work on your Capstone
+
+For next week I was going to perform the [Threat Actor Scenario Execution - Emulating bank card and making a purchase using nfc](https://github.com/ecrawford-0/Capstone/issues/65) task. Also I was going to look into 
+
 ## Week 4
 
 ### Summary of accomplishments, tasks worked on, tasks completed
