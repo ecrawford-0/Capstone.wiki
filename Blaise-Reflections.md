@@ -43,6 +43,7 @@
 * Summary of accomplishments, tasks worked on, tasks completed 
   * The tasks I was going to work on were preparations for two threat actor scenarios: Relay Attack and RFID Door unlock.
   * What I ended up working on was determining the vulnerabilities of RFID. 
+  * Scheduled a meeting with Ali regarding NFC malware
 * Issues encountered and how you addressed them
   * Upon attempting to create the threat actor scenarios, I realize it was not feasible, at least wit the technology at hand. As previously discovered, low-frequency RFID is not something easily intercepted. I attempted different methods of _covertly_ scanning my ID card and thinking of situations where a threat actor read the card.
   * What I decided to do instead was pivot the scope of this spring to focus on vulnerabilities instead. While I am unable to intercept the RFID signal when unlocking my door, I am able to emulate and clone the ID. (Please note I did not and will not clone my ID). This is a vulnerability by the reader, as it has no way to differ an id card from a relay device. Unlike the car in earlier testing.
