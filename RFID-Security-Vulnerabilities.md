@@ -1,8 +1,13 @@
 ## ID Cards
 ### Access Control
 Flipper Zero can read and emulate ID cards. 
-In all of our testing, the respective readers for these cards would see the Flipper Zero no differently than it sees the physical ID cards. What this tells us is that they are vulnerable to relay attacks and card cloning. 
+In all of our testing, the respective readers for these cards would see the Flipper Zero no differently than it sees the physical ID cards. What this tells us is that the readers are vulnerable to relay attacks and card cloning. The readers do not have a strong cryptographic protocol or encryption to protect against this sort of attack. 
+
 The implications of this are that a threat actor could come across an unattended ID card, copy it to a blank card, and distribute to gain unauthorized access to somewhere all without alerting the owner by stealing their physical card.
+
+One way to prevent relay attacks is to look to card keyfobs. These use rolling codes, random and unpredictable codes are exchanged between the reader and the card so that it cannot be relayed. 
+In regard to preventing cloning attacks: The back-end server verifies the RFID card's response with a private key. (Burmester)
+
 
 _Please note that we did not clone any ID cards out of ethical concern. Any mention of cloning ID cards is purely hypothetical based on research and testing._
 
@@ -15,3 +20,7 @@ RFID cards are entrusted to members of an organization. We wanted to find out ho
 An RFID card was beat with a Meat Tenderizer and read with the Flipper Zero after each hit to determine if it was still working. After the fourth hit, the card stopped functioning. This suggests that RFID cards are not the that durable and can be easily broken.
 
 <img width="1024" alt="signal-2023-02-24-145329" src="https://user-images.githubusercontent.com/59936853/221278978-35c02969-53ea-4e8d-807e-bd57af1785c6.png">
+
+
+## Sources
+1. _Burmester, Mike, and Breno de Medeiros . RFID Security: Attacks, Countermeasures and Challenges . Florida State University, https://www.cs.fsu.edu/~burmeste/133.pdf._
