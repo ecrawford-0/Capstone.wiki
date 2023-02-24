@@ -8,3 +8,10 @@ _Please note that we did not clone any ID cards out of ethical concern. Any ment
 
 Flipper Zero displays information about the read RFID card.
 Access Control aside, depending on what information the card sends out in its RFID signal, the threat actor could gain access to virtual locations. 
+
+### Durability
+RFID cards are entrusted to members of an organization. We wanted to find out how durable these cards are. If it is damaged, will it still work, and what is the limit?
+
+An RFID card was beat with a Meat Tenderizer and read with the Flipper Zero after each hit to determine if it was still working. After the fourth hit, the card stopped functioning. This suggests that RFID cards are not the that durable and can be easily broken.
+
+![signal-2023-02-24-145329](https://user-images.githubusercontent.com/59936853/221277898-8c913974-3232-490d-b29d-60947a4b4718.jpeg)
