@@ -39,7 +39,7 @@
 
 ## Sprint 2
 
-### Week 5 : 2/13 - 2/29
+### Week 5 : 2/13 - 2/19
 * Summary of accomplishments, tasks worked on, tasks completed 
   * The tasks I was going to work on were preparations for two threat actor scenarios: Relay Attack and RFID Door unlock.
   * What I ended up working on was determining the vulnerabilities of RFID. 
@@ -52,3 +52,15 @@
   * Found out that ChatGPT can be used as a better search engine than Google when troubleshooting very specific issues.
 * Thoughts/ideas that may impact the next week of work on your Capstone
   * I would like to be able to clone an RFID card to a new card and then cut the new card in half to see how the data changes. However, I would need to find an ethical way to do this. It would be unethical for me to try this with my school ID. 
+
+### Week 6 : 2/20 - 2/26
+* Summary of accomplishments, tasks worked on, tasks completed 
+  * Met with Ali
+  * Broke NFC/RFID cards
+  * Documented RFID Vulnerabilities
+* Issues encountered and how you addressed them
+  * In the meeting with Ali we figured out that NFC Malware is not going to be a dense enough task for us to complete in Sprint 3 on this short notice. We will instead focus little on making the Malware POC and also look at other RFID/NFC hardware from IoT at LC.
+* Skills acquired or strengthened and lessons learned
+  * Having a Security feature not be exploitable is a good thing 
+* Thoughts/ideas that may impact the next week of work on your Capstone
+  * I may look into Flipper Zero software addons to expand its toolkit
