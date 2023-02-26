@@ -16,4 +16,16 @@ The following will document the testing and implications for a possible maliciou
 4. Select `Add a record`
 5. Select `URL/URI`
 6. Enter the URL, if you want use a bit.ly link or other link shortening websites if desired
-7.   
+7. Press `OK`
+8. Go back to the `Write` menu
+9. Select the option to write to the card 
+10. Make sure the NFC tag is close to write data to it
+11. Now when anyone approaches the card, a notification will pop up with the link they could press. 
+
+The following video shows how easy it is to write a url to nfc card using a mobile device 
+
+[![image](https://user-images.githubusercontent.com/61421800/221386482-4eb7960c-f796-447f-82d8-61b281a48366.png)](https://www.youtube.com/shorts/LYdLi3cshPo)
+
+## Implications 
+
+With the ease of writing to a nfc tag, there are some security implications with this. First is that a threat actor could have a nfc business card, or even create one with a nfc tag and any regular business card. They could use the nfc tools to write a malicious url. All they would need to do is socially engineer a person into scanning their card and following the link. There are multiple url shorteners that exist to further obfuscate the url and possibly seem less suspicious to the average person. 
