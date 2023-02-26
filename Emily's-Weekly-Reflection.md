@@ -1,3 +1,19 @@
+***
+## Week 6 
+
+### Summary of accomplishments, tasks worked on, tasks completed
+
+For this week I worked the [Threat Actor Scenario Execution - Emulating bank card and making a purchase using nfc](https://github.com/ecrawford-0/Capstone/issues/65) task. Additionally both myself and Blaise [meet with professor Ali Hadi](https://github.com/ecrawford-0/Capstone/issues/67) to discuss NFC malware and the feasibility in preparation for sprint 3. Lastly I created a new task called [Malicious NFC Tag Proof of Concept](https://github.com/ecrawford-0/Capstone/issues/40) for creating a malicious nfc tag proof of concept and documented the procedure and implications.   
+
+### Issues encountered and how you addressed them
+During our meeting with Ali, we found out the nfc malware couldn't be its own sprint, we found that by using the nfc tools application I have already been using the entire time it would be easier than expected to create a malicious nfc tools proof of concept. With this I still wanted to cover the topic as we previously planned, but it just became a task instead of a full-blown sprint. As discussed in the Sprint 2 update meeting on 2/24, we would change sprint 3 to be more hardware focused overall. 
+
+### Skills acquired or strengthened and lessons learned
+I learned that with some of these testing it was good that we weren't finding vulnerabilities. It means that the technology is secure which is a good fining on its own. 
+
+### Thoughts/ideas that may impact the next week of work on your Capstone
+Next week will be for wrapping up sprint 2 and possibly tackling compromised Point of sales simulation. However, if I can't tackle it then I would say we have enough information already gathered from the previous two simulations/vulnerabilities explored for NFC. 
+***
 ## Week 5
 
 ### Summary of accomplishments, tasks worked on, tasks completed
@@ -15,7 +31,7 @@ I learned how to pivot when my current scenario isn't working. This was also the
 ### Thoughts/ideas that may impact the next week of work on your Capstone
 
 For next week I was going to perform the [Threat Actor Scenario Execution - Emulating bank card and making a purchase using nfc](https://github.com/ecrawford-0/Capstone/issues/65) task. Also I was going to look into 
-
+***
 ## Week 4
 
 ### Summary of accomplishments, tasks worked on, tasks completed
