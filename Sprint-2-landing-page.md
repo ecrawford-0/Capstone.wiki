@@ -48,8 +48,7 @@ The second task consists of the actual execution of this threat actor scenario. 
 The next task I worked on was for creating a malicious nfc tag proof-of-concept. For this task I documented how how created the proof-of-concept as well as a video walkthrough of how to do so on a mobile device. 
 
 **Associated Discrete task issue**
-- [Malicious NFC Tag Proof of Concept](https://github.com/ecrawford-
-0/Capstone/issues/40)
+- [Malicious NFC Tag Proof of Concept](https://github.com/ecrawford-0/Capstone/issues/40)
 
 **Associated wiki page**
 - [Malicious NFC proof of concept](https://github.com/ecrawford-0/Capstone/wiki/Malicious-NFC-proof-of-concept)
