@@ -27,7 +27,7 @@ RFID cards are entrusted to members of an organization. We wanted to find out ho
 
 For this experiment, an RFID card was beat with a Meat Tenderizer and read with the Flipper Zero after each hit to determine if it was still working.
 
-## Results 
+### Results 
 After four hits with the tenderizer, the card stopped functioning. This suggests that RFID cards are not the that durable and can be easily broken. 
 
 From our findings, no data was recoverable from the card after it was disabled. 
