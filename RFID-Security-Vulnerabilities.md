@@ -1,4 +1,11 @@
-## ID Cards
+
+# Introduction
+The following will serve as a centralized summary of all the different experiments both abandoned and completed and the takeaways from them each.
+
+## RFID Relay Attack & Member ID Cards
+### Overview
+The goal for this task was to perform a Relay Attack when unlocking a door with an RFID card. The experiment was unsuccessful due to limitations with the Flipper Zero, though some potential security vulnerabilities were identified with the RFID card and door reader. 
+
 ### Access Control
 Flipper Zero can read and emulate ID cards. 
 In all of our testing, the respective readers for these cards would see the Flipper Zero no differently than it sees the physical ID cards. What this tells us is that the readers are vulnerable to relay attacks with the right set of tools and card cloning. The readers do not have a strong cryptographic protocol or encryption to protect against this sort of attack. 
@@ -14,10 +21,14 @@ _Please note that we did not clone any ID cards out of ethical concern. Any ment
 Flipper Zero displays information about the read RFID card.
 Access Control aside, depending on what information the card sends out in its RFID signal, the threat actor could gain access to virtual locations. 
 
-### Durability
+## RFID Durability Test
+## Overview
 RFID cards are entrusted to members of an organization. We wanted to find out how durable these cards are. If it is damaged, will it still work, and what is the limit? Is it safe to discard an RFID card? 
 
-An RFID card was beat with a Meat Tenderizer and read with the Flipper Zero after each hit to determine if it was still working. After the fourth hit, the card stopped functioning. This suggests that RFID cards are not the that durable and can be easily broken. 
+For this experiment, an RFID card was beat with a Meat Tenderizer and read with the Flipper Zero after each hit to determine if it was still working.
+
+## Results 
+After four hits with the tenderizer, the card stopped functioning. This suggests that RFID cards are not the that durable and can be easily broken. 
 
 From our findings, no data was recoverable from the card after it was disabled. 
 
