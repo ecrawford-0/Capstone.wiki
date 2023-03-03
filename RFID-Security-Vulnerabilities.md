@@ -28,7 +28,17 @@ One interesting thing to note is that the ID Reader used in this vulnerability a
 ### Overview
 RFID cards are entrusted to members of an organization. We wanted to find out how durable these cards are. If it is damaged, will it still work, and what is the limit? Is it safe to discard an RFID card? 
 
-For this experiment, an RFID card was beat with a Meat Tenderizer and read with the Flipper Zero after each hit to determine if it was still working.
+### Materials Used
+* Meat Tenderizer
+* RFID Card
+* Flipper Zero
+
+### Procedure
+1. Read with Flipper Zero RFID card to confirm that it is readable
+2. Place RFID card on a flat surface
+3. Hit the RFID card with a meat tenderizer
+4. Read the card to check if it is still readable
+5. Repeat steps 3 & 4 until it stops being readable
 
 ### Results and Conclusion
 After four hits with the tenderizer, the card stopped functioning. This suggests that RFID cards are not the that durable and can be easily broken. 
