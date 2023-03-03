@@ -14,12 +14,25 @@ The purpose of this sprint is to test the feasibility of interception style atta
 ## Discrete Tasks 
 _These tasks were last updated to this page on 2/13/23_
 
-- [ ] [Threat Actor Scenario Prep - compromised point of sales terminal](https://github.com/ecrawford-0/Capstone/issues/57)
-- [ ] [Threat Actor Scenario Execute - Compromised point of sales](https://github.com/ecrawford-0/Capstone/issues/39)
-- [ ] [Threat Actor Scenario Prep - MITM attack with Flipper Zero and apple pay](https://github.com/ecrawford-0/Capstone/issues/56)
-- [ ] [Threat Actor Scenario Execute - MITM attack with Flipper Zero and apple pay](https://github.com/ecrawford-0/Capstone/issues/61)
-- [ ] [RFID Vulnerabilities - Relay Attcks](https://github.com/ecrawford-0/Capstone/issues/62)
-- [ ] [RFID Vulnerabilities - Member ID Cards](https://github.com/ecrawford-0/Capstone/issues/63)
+### Successfully completed 
+
+- [x] [RFID Vulnerabilities - Relay Attcks](https://github.com/ecrawford-0/Capstone/issues/62)
+- [x] [RFID Vulnerabilities - Member ID Cards](https://github.com/ecrawford-0/Capstone/issues/63)
+- [x] [Threat Actor Scenario Prep - Emulating bank card and making a purchase using nfc](https://github.com/ecrawford-0/Capstone/issues/64)
+- [x] [Threat Actor Scenario Execution - Emulating bank card and making a purchase using nfc](https://github.com/ecrawford-0/Capstone/issues/65)
+- [x] [Malicious NFC Tag Proof of Concept](https://github.com/ecrawford-0/Capstone/issues/40)
+- [x] [Break an RFID card](https://github.com/ecrawford-0/Capstone/issues/69)
+- [x] [Break an NFC card](https://github.com/ecrawford-0/Capstone/issues/70)
+- [x] [NFC vulnerabilities grand writeup](https://github.com/ecrawford-0/Capstone/issues/71)
+
+### Abandoned/found unsuccessful 
+
+-  [Threat Actor Scenario Prep - compromised point of sales terminal](https://github.com/ecrawford-0/Capstone/issues/57)
+-  [Threat Actor Scenario Execute - Compromised point of sales](https://github.com/ecrawford-0/Capstone/issues/39)
+- [Threat Actor Scenario Prep - MITM attack with Flipper Zero and apple pay](https://github.com/ecrawford-0/Capstone/issues/56)
+- [Threat Actor Scenario Execute - MITM attack with Flipper Zero and apple pay](https://github.com/ecrawford-0/Capstone/issues/61)
+- [Threat Actor Scenario Prep - RFID Door Unlock](https://github.com/ecrawford-0/Capstone/issues/58)
+- [Threat Actor Scenario Prep - Relay Attack](https://github.com/ecrawford-0/Capstone/issues/38)
 
 [Project Board Link](https://github.com/users/ecrawford-0/projects/8)
 
@@ -53,6 +66,13 @@ The next task I worked on was for creating a malicious nfc tag proof-of-concept.
 **Associated wiki page**
 - [Malicious NFC proof of concept](https://github.com/ecrawford-0/Capstone/wiki/Malicious-NFC-proof-of-concept)
 
+For the final task I created a centralized wiki page that covered conclusions on all the experiments including those successfully completed and those abandoned. 
+
+**Associated Discrete task issue**
+- [NFC vulnerabilities grand writeup](https://github.com/ecrawford-0/Capstone/issues/71)
+**Associated wiki page**
+- https://github.com/ecrawford-0/Capstone/wiki/NFC-Security-Vulnerabilities/
+
 *** 
 
 ### RFID related tasks 
@@ -79,7 +99,11 @@ The last task I worked on was durability testing for NFC cards.
 - [Break an NFC card](https://github.com/ecrawford-0/Capstone/issues/70)
 
 **Associated Wiki page**
-- [RFID Security Vulnerabiltieis](https://github.com/ecrawford-0/Capstone/wiki/NFC-Security-Vulnerabilities)
+- [RFID Security Vulnerabilities](https://github.com/ecrawford-0/Capstone/wiki/NFC-Security-Vulnerabilities)
+
+## Outcomes
+
+This sprint was much more difficult than sprint 1. Most of the troubles came from the fact that we couldn't get every attack scenario to work out for one reason or another. Sometimes it was an issue with our environment not physically able to re-create the scenario we wanted, but other times it seemed that the technology could not reasonably be exploited. In that way it was helpful to understand that the security was better than we initially thought it would be. The first outcome called Create repeatable attack simulation framework for our simulations didn't become super applicable because we found out that some of the tests weren't possible. However we still were able to come up with some scenarios and test the effectiveness/ineffectiveness of them. In most of the cases we disproved the feasibility of most attacks we originally thought up of. We were able to document implications from the simulations. 
 
 ## Links to Weekly Reflections 
 
