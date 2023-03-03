@@ -12,7 +12,7 @@ The purpose of this sprint is to test the feasibility of interception style atta
 - Determine Vulnerabilities with NFC/RFID and interpret Security implications
  
 ## Discrete Tasks 
-_These tasks were last updated to this page on 2/13/23_
+_These tasks were last updated to this page on 3/3/23_
 
 ### Successfully completed 
 
