@@ -16,6 +16,7 @@ The final test was to cut the card in half. The card stopped functioning after b
 ### Results and conclusion 
 From our findings, no data was recoverable from the card after it was disabled. A takeaway is that if needing to dispose of a nfc id card, it is best to cut the card in half. 
 
+
 ## MITM attack with flipper zero and apple pay
 
 For this test we wanted to find out if it was possible to use the Flipper Zero to intercept and read data when we try to make a payment using apple pay. 
@@ -44,6 +45,11 @@ For this test we wanted to create a malicious nfc tag proof of concept. For this
 
 Creating the link was actually more simple than we initially thought it would be. We even used a url shortener to further mask our website. Even though the technical work required for this experiment was low, it showed us how easily something like this could be used. Someone with malicious intent could easily use a nfc card to trick them into visiting a malicious website. 
 
+## Compromised point of sales terminal simulation
 
+For this test we wanted to determine what kind of information could be read if a point of sales terminal was compromised and an adversary could view the traffic. 
 
+### Results and conclusion
+
+As previously found from the first part of the emulating a bank card simulation, not much bank card information can be determined when tapping the card to the ACR 122U reader. This is because if not actively making a purchase the ACR 122U is just reading the actually nfc chip embedded in the card. We also looked at the possibility of finding a free Point of sales software and downloading it to the vm to see if we could find anything. However, we could not find any software that could be used in the way we wanted to. Lastly we found a security researcher's blog on a compromised point of sales terminal proof of concept. However they used more hardware we didn't have access to so it was not possible to replicate the test the same way the researcher was able to. 
 
