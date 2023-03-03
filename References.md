@@ -55,7 +55,8 @@ The following table includes references related to NFC and RFID.
 | 25        | This reference explains Application Protocol Data Unit (APDU) |
 | 26        | Buetler, Ivan. Smart Card APDU Analysis. https://www.blackhat.com/presentations/bh-usa-08/Buetler/BH_US_08_Buetler_SmartCard_APDU_Analysis_V1_0_2.pdf. Black Hat Briefings 2008, Las Vegas. |
 | 26        | Presentation slides on a briefing of Smart Card APDU hacking and security |
-
+| 27        | Burmester, Mike, and Breno de Medeiros . RFID Security: Attacks, Countermeasures and Challenges . Florida State University, https://www.cs.fsu.edu/~burmeste/133.pdf. | 
+| 27       | More information on RFID attacks used during sprint 2| 
 ---
 
 
