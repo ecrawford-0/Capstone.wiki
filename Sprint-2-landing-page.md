@@ -56,8 +56,30 @@ The next task I worked on was for creating a malicious nfc tag proof-of-concept.
 *** 
 
 ### RFID related tasks 
-## Outcome 
+The first task I was going to work on was RFID Relay Attack emulation. However, this was changed to be broken int two tasks focused on RFID security vulnerabilities.
 
+**Associated Discrete task issues**
+- [RFID Vulnerabilities - Relay Attcks](https://github.com/ecrawford-0/Capstone/issues/62)
+- [RFID Vulnerabilities - Member ID Cards](https://github.com/ecrawford-0/Capstone/issues/63)
+
+**Associated Wiki page**
+- [RFID Security Vulnerabiltieis](https://github.com/ecrawford-0/Capstone/wiki/RFID-Security-Vulnerabilities)
+
+The next task I worked on was durability testing for RFID cards.
+
+**Associated Discrete task issue**
+- [Break an RFID card](https://github.com/ecrawford-0/Capstone/issues/69)
+
+**Associated Wiki page**
+- [RFID Security Vulnerabiltieis](https://github.com/ecrawford-0/Capstone/wiki/RFID-Security-Vulnerabilities)
+
+The last task I worked on was durability testing for NFC cards.
+
+**Associated Discrete task issue**
+- [Break an NFC card](https://github.com/ecrawford-0/Capstone/issues/70)
+
+**Associated Wiki page**
+- [RFID Security Vulnerabiltieis](https://github.com/ecrawford-0/Capstone/wiki/NFC-Security-Vulnerabilities)
 
 ## Links to Weekly Reflections 
 
