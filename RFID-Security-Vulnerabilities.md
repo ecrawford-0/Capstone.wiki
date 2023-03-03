@@ -25,7 +25,7 @@ Access Control aside, depending on what information the card sends out in its RF
 One interesting thing to note is that the ID Reader used in this vulnerability assessment could read the ID card from up to ~7 CMs away. (As Documented [here](https://github.com/ecrawford-0/Capstone/wiki/Basic-RFID-Range-Testing)) Whereas the Flipper Zero can only read RFID cards when they are nearly touching the back of the chassis. While this could be a result of the Flipper's compact design, it could very well also be that the Flipper's RFID reader is a higher frequency than the door's reader. This suggests that the door has an older, more vulnerable RF system. 
 
 ## RFID Durability Test
-## Overview
+### Overview
 RFID cards are entrusted to members of an organization. We wanted to find out how durable these cards are. If it is damaged, will it still work, and what is the limit? Is it safe to discard an RFID card? 
 
 For this experiment, an RFID card was beat with a Meat Tenderizer and read with the Flipper Zero after each hit to determine if it was still working.
