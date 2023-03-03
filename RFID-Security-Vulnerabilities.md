@@ -39,4 +39,4 @@ From our findings, no data was recoverable from the card after it was disabled.
 
 
 ## Sources
-1. _Burmester, Mike, and Breno de Medeiros . RFID Security: Attacks, Countermeasures and Challenges . Florida State University, https://www.cs.fsu.edu/~burmeste/133.pdf._
+27. _Burmester, Mike, and Breno de Medeiros . RFID Security: Attacks, Countermeasures and Challenges . Florida State University, https://www.cs.fsu.edu/~burmeste/133.pdf._
