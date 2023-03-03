@@ -15,7 +15,7 @@ Flipper Zero displays information about the read RFID card.
 Access Control aside, depending on what information the card sends out in its RFID signal, the threat actor could gain access to virtual locations. 
 
 ### Durability
-RFID cards are entrusted to members of an organization. We wanted to find out how durable these cards are. If it is damaged, will it still work, and what is the limit?
+RFID cards are entrusted to members of an organization. We wanted to find out how durable these cards are. If it is damaged, will it still work, and what is the limit? Is it safe to discard an RFID card? 
 
 An RFID card was beat with a Meat Tenderizer and read with the Flipper Zero after each hit to determine if it was still working. After the fourth hit, the card stopped functioning. This suggests that RFID cards are not the that durable and can be easily broken. 
 
