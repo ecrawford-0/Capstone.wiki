@@ -2,7 +2,7 @@
 **A Champlain College Capstone by Blaise Notter and Emily Crawford**
 
 Our mission is to determine the security and associated risks of using Near Field Communication in daily life. This technology is widely used in today's world for many purposes. Our goal for the end of the Fall 2022 Semester is to finish basic testing and be prepared for attacking next semester.
-## Admin
+## 📁 Admin 📁
 
 ### Spring 2023 Sprints
 - [Kanban Project Board](https://github.com/users/ecrawford-0/projects/8/views/1)
