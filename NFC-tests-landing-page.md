@@ -1,6 +1,6 @@
 ## Introduction
 
-This page will serve as the landing page for all field testing performed. 
+This page will serve as the landing page for all field testing performed for NFC.
 
 ## Links to the tests 
   - [[Basic NFC Range Testing]]
