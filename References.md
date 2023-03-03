@@ -1,7 +1,7 @@
 The following table includes references related to NFC and RFID.
 
 
-
+## Fall 2022 sources 
 | Corresponding Source #  | Citation/notes |
 | --------- | -------------- |
 | 1         |Akinyokun, Nicholas, and Vanessa Teague. “Security and Privacy Implications of NFC-Enabled Contactless Payment Systems.” _Proceedings of the 12th International Conference on Availability, Reliability and Security_, Association for Computing Machinery, 2017, pp. 1–10. _ACM Digital Library_, https://doi.org/10.1145/3098954.3103161. | 
@@ -49,14 +49,27 @@ The following table includes references related to NFC and RFID.
 | 22        | This webpage contains standards for RFID technologies. |
 | 23        | Tom, Karygiannis, et al. Guidelines for Securing Radio Frequency Identification (RFID) Systems. US Department of Commerce , Apr. 2007, https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-98.pdf. |
 | 23        | This framework covers guidelines for securing radio frequency identification (RFID) systems that organizations should follow. |
-| 24        | “NFC Fun with Python.” _Sigsec_, 1 Apr. 2019, https://blog.sigsec.net/posts/2019/04/nfc-fun-with-python.html. |                                                                                                                             
-| 24        | Used tutorial on how to read NFC packets in wireshark | 
-| 25        | APDUs. https://docs.yubico.com/yesdk/users-manual/yubikey-reference/apdu.html. Accessed 11 Feb. 2023. |
-| 25        | This reference explains Application Protocol Data Unit (APDU) |
-| 26        | Buetler, Ivan. Smart Card APDU Analysis. https://www.blackhat.com/presentations/bh-usa-08/Buetler/BH_US_08_Buetler_SmartCard_APDU_Analysis_V1_0_2.pdf. Black Hat Briefings 2008, Las Vegas. |
-| 26        | Presentation slides on a briefing of Smart Card APDU hacking and security |
+
+
+## Sprint 2023 - Sprint 1 sources used 
+| Corresponding Source #  | Citation/notes |
+| --------- | -------------- |
+| 24       | APDUs. https://docs.yubico.com/yesdk/users-manual/yubikey-reference/apdu.html. Accessed 11 Feb. 2023. |
+| 24        | This reference explains Application Protocol Data Unit (APDU) |
+| 25        | Buetler, Ivan. Smart Card APDU Analysis. https://www.blackhat.com/presentations/bh-usa-08/Buetler/BH_US_08_Buetler_SmartCard_APDU_Analysis_V1_0_2.pdf. Black Hat Briefings 2008, Las Vegas. |
+| 25        | Presentation slides on a briefing of Smart Card APDU hacking and security |
+| 26        | “NFC Fun with Python.” _Sigsec_, 1 Apr. 2019, https://blog.sigsec.net/posts/2019/04/nfc-fun-with-python.html. |                                                                                                                             
+| 26        | Used tutorial on how to read NFC packets in wireshark | 
+
+
+
+## Sprint 2023 - Sprint 2 sources used 
+| Corresponding Source #  | Citation/notes |
+| --------- | -------------- |
 | 27        | Burmester, Mike, and Breno de Medeiros . RFID Security: Attacks, Countermeasures and Challenges . Florida State University, https://www.cs.fsu.edu/~burmeste/133.pdf. | 
 | 27       | More information on RFID attacks used during sprint 2| 
+| 28       | “Intro to NFC Payment Relay Attacks.” _Salvador Mendoza_, 2 Dec. 2018, https://salmg.net/2018/12/01/intro-to-nfc-payment-relay-attacks/ | 
+| 28       |  Demo on a NFC compromised POS          |
 ---
 
 
