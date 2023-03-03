@@ -1,6 +1,6 @@
 ## NTAG215
 ### Durability
-We wanted to find out how durable these cards are. If it is damaged, will it still work, and what is the limit?
+We wanted to find out how durable these cards are. If it is damaged, will it still work, and what is the limit? Is it safe to discard an NFC card?
 
 A NTAG215 card was beat with a Meat Tenderizer and read with the Flipper Zero after each hit to determine if it was still working. After the twenty-fifth, the card was still functioning functioning. Showing that NFC cards are fairly durable. 
 
