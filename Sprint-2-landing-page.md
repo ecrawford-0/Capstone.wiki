@@ -99,7 +99,7 @@ The last task I worked on was durability testing for NFC cards.
 - [Break an NFC card](https://github.com/ecrawford-0/Capstone/issues/70)
 
 **Associated Wiki page**
-- [RFID Security Vulnerabilities](https://github.com/ecrawford-0/Capstone/wiki/NFC-Security-Vulnerabilities)
+- [NFC card durability test](https://github.com/ecrawford-0/Capstone/wiki/NFC-card-durability-test)
 
 ## Outcomes
 
