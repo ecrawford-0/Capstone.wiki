@@ -1,7 +1,7 @@
 ## ID Cards
 ### Access Control
 Flipper Zero can read and emulate ID cards. 
-In all of our testing, the respective readers for these cards would see the Flipper Zero no differently than it sees the physical ID cards. What this tells us is that the readers are vulnerable to relay attacks and card cloning. The readers do not have a strong cryptographic protocol or encryption to protect against this sort of attack. 
+In all of our testing, the respective readers for these cards would see the Flipper Zero no differently than it sees the physical ID cards. What this tells us is that the readers are vulnerable to relay attacks with the right set of tools and card cloning. The readers do not have a strong cryptographic protocol or encryption to protect against this sort of attack. 
 
 The implications of this are that a threat actor could come across an unattended ID card, copy it to a blank card, and distribute to gain unauthorized access to somewhere all without alerting the owner by stealing their physical card.
 
