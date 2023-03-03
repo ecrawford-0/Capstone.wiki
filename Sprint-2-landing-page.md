@@ -105,6 +105,8 @@ The last task I worked on was durability testing for NFC cards.
 
 This sprint was much more difficult than sprint 1. Most of the troubles came from the fact that we couldn't get every attack scenario to work out for one reason or another. Sometimes it was an issue with our environment not physically able to re-create the scenario we wanted, but other times it seemed that the technology could not reasonably be exploited. In that way it was helpful to understand that the security was better than we initially thought it would be. The first outcome called Create repeatable attack simulation framework for our simulations didn't become super applicable because we found out that some of the tests weren't possible. However we still were able to come up with some scenarios and test the effectiveness/ineffectiveness of them. In most of the cases we disproved the feasibility of most attacks we originally thought up of. We were able to document implications from the simulations. 
 
+## [References](https://github.com/ecrawford-0/Capstone/wiki/References) 
+
 ## Links to Weekly Reflections 
 
 - [Blaise's Weekly Reflection](https://github.com/ecrawford-0/Capstone/wiki/Blaise-Reflections)
