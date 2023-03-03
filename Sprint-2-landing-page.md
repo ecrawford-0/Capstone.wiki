@@ -70,6 +70,7 @@ For the final task I created a centralized wiki page that covered conclusions on
 
 **Associated Discrete task issue**
 - [NFC vulnerabilities grand writeup](https://github.com/ecrawford-0/Capstone/issues/71)
+
 **Associated wiki page**
 - https://github.com/ecrawford-0/Capstone/wiki/NFC-Security-Vulnerabilities/
 
