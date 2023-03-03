@@ -20,8 +20,10 @@
    - [[NFC capturing VM setup]]
    - [[NFC tools software general testing]]
    - [[NFC tools and wireshark testing]]
+   - [[NFC Security Vulnerabilities]]
 - #### ==== RFID Tests ====
    - [[Basic RFID Range Testing]]
    - [[RFID Defense Testing]]
    - [RFID Raw Analysis](https://github.com/ecrawford-0/Capstone/wiki/RAW-RFID-Findings)
+   - [RFID Security Vulnerabilities](https://github.com/ecrawford-0/Capstone/wiki/RFID-Security-Vulnerabilities)
    - [[Car Fob Testing]]
