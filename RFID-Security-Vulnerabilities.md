@@ -21,6 +21,9 @@ _Please note that we did not clone any ID cards out of ethical concern. Any ment
 Flipper Zero displays information about the read RFID card.
 Access Control aside, depending on what information the card sends out in its RFID signal, the threat actor could gain access to virtual locations. 
 
+### A Note About Reader Frequency 
+One interesting thing to note is that the ID Reader used in this vulnerability assessment could read the ID card from up to ~7 CMs away. (As Documented [here](https://github.com/ecrawford-0/Capstone/wiki/Basic-RFID-Range-Testing)) Whereas the Flipper Zero can only read RFID cards when they are nearly touching the back of the chassis. While this could be a result of the Flipper's compact design, it could very well also be that the Flipper's RFID reader is a higher frequency than the door's reader. This suggests that the door has an older, more vulnerable RF system. 
+
 ## RFID Durability Test
 ## Overview
 RFID cards are entrusted to members of an organization. We wanted to find out how durable these cards are. If it is damaged, will it still work, and what is the limit? Is it safe to discard an RFID card? 
@@ -34,8 +37,6 @@ From our findings, no data was recoverable from the card after it was disabled.
 
 <img width="1024" alt="signal-2023-02-24-145329" src="https://user-images.githubusercontent.com/59936853/221278978-35c02969-53ea-4e8d-807e-bd57af1785c6.png">
 
-### A Note About Reader Frequency 
-One interesting thing to note is that the ID Reader used in this vulnerability assessment could read the ID card from up to ~7 CMs away. (As Documented [here](https://github.com/ecrawford-0/Capstone/wiki/Basic-RFID-Range-Testing)) Whereas the Flipper Zero can only read RFID cards when they are nearly touching the back of the chassis. While this could be a result of the Flipper's compact design, it could very well also be that the Flipper's RFID reader is a higher frequency than the door's reader. This suggests that the door has an older, more vulnerable RF system. 
 
 ## Sources
 1. _Burmester, Mike, and Breno de Medeiros . RFID Security: Attacks, Countermeasures and Challenges . Florida State University, https://www.cs.fsu.edu/~burmeste/133.pdf._
