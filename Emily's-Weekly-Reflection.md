@@ -1,4 +1,20 @@
 ***
+## Week 7
+
+### Summary of accomplishments, tasks worked on, tasks completed
+For this week I focused on trying to make progress for the [Threat Actor Scenario Prep - compromised point of sales terminal](https://github.com/ecrawford-0/Capstone/issues/57) task. I created and finished a new task called [NFC vulnerabilities grand writeup](https://github.com/ecrawford-0/Capstone/issues/71), this sprint had many attack scenarios that didn't work as we wanted, but it may be helpful to document the success and failure if someone where to take this capstone over next year. I also worked on cleaning up the wiki page, which included reorganizing the homepage and references pages. Lastly I recorded the demo video with blaise. 
+
+
+### Issues encountered and how you addressed them
+I worked on the [Threat Actor Scenario Prep - compromised point of sales terminal](https://github.com/ecrawford-0/Capstone/issues/57) task, however it ultimately did not work. It came down to a lack of sufficient hardware. I also think in my [Threat Actor Scenario Prep - Emulating bank card and making a purchase using nfc](https://github.com/ecrawford-0/Capstone/issues/64) task, it could've been the compromised point of sales task, but I wanted to see if I could do more and ultimately I couldn't with what I had. In the end I decided to scrap that specific tasks. I did find more research on how to do the scenario to a much greater degree of detail. 
+
+
+### Skills acquired or strengthened and lessons learned
+In this sprint I tried to use ChatGPT for trying to brainstorm scenarios I could simulate, however it can sometimes lead me down a rabbit hole that can't work with what I have so that is something I'll remember when trying to use it in the future. 
+
+### Thoughts/ideas that may impact the next week of work on your Capstone
+As discussed earlier Blaise and I will be trying to focus more on hardware of NFC and possibly finding any security vulnerabilities with it. 
+***
 ## Week 6 
 
 ### Summary of accomplishments, tasks worked on, tasks completed
