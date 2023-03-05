@@ -64,3 +64,16 @@
   * Having a Security feature not be exploitable is a good thing 
 * Thoughts/ideas that may impact the next week of work on your Capstone
   * I may look into Flipper Zero software addons to expand its toolkit
+
+### Week 7 : 2/27 - 3/5
+* Summary of accomplishments, tasks worked on, tasks completed 
+  * Met with Tom Claflin to procure a smart phone from the next sprint
+  * Finished documenting RFID vulnerabilities
+  * Cleaned up the GitHub
+  * Demonstration
+* Issues encountered and how you addressed them
+  * It was difficult to determine id there was anymore work I could do for this Sprint but decided to find some resources to help Emily in determining if we could do the Pos test and clean up documentation
+* Skills acquired or strengthened and lessons learned
+  * I need to work on thinking a little more before doing. I jumped into the durability testing and didn't think about properly recording what I was doing
+* Thoughts/ideas that may impact the next week of work on your Capstone
+  * We are allowed to return the phone in any condition, which allows us to take apart the phone and test the NFC chip
