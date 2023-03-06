@@ -6,6 +6,8 @@
    - [Emily's Weekly Reflections](https://github.com/ecrawford-0/Capstone/wiki/Emily's-Weekly-Reflection)
 - [[Sprint 1 landing page]]
 - [[Sprint 2 landing page]]
+- [[Sprint 3 landing page]]
+
 ***
 ###  📐 Planning 📐 
 - [ Potential Topic List ](https://github.com/ecrawford-0/Capstone/wiki/Potential-Topic-List)
