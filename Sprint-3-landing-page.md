@@ -2,7 +2,15 @@
 The following will document relevant information about sprint 3.
 
 ## Deliverable Statement
+The purpose of this sprint is focused on learning about the nfc hardware inside of mobile devices. We want to see if there are any possible security implications/vulnerabilities by dissembling the technology. 
+
+ 
 ## Objectives
+
+- Be able to successfully disassemble a mobile phone and document the process.
+- Understand nfc hardware inside of the mobile phone.
+- Determine if there are any ways to exploit nfc on a hardware level. 
+
 
 ## Discrete Tasks 
 
