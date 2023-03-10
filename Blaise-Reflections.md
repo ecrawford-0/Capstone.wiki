@@ -77,3 +77,5 @@
   * I need to work on thinking a little more before doing. I jumped into the durability testing and didn't think about properly recording what I was doing
 * Thoughts/ideas that may impact the next week of work on your Capstone
   * We are allowed to return the phone in any condition, which allows us to take apart the phone and test the NFC chip
+
+###
