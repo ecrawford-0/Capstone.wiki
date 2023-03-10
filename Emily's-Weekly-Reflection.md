@@ -1,4 +1,14 @@
 ***
+## Week 8
+
+### Summary of accomplishments, tasks worked on, tasks completed
+For this week I tried to gather as much background research on the Nexus phone we acquired for nfc hardware testing. I looked to see 
+### Issues encountered and how you addressed them
+
+### Skills acquired or strengthened and lessons learned
+
+### Thoughts/ideas that may impact the next week of work on your Capstone
+***
 ## Week 7
 
 ### Summary of accomplishments, tasks worked on, tasks completed
