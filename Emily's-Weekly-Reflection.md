@@ -2,12 +2,19 @@
 ## Week 8
 
 ### Summary of accomplishments, tasks worked on, tasks completed
-For this week I tried to gather as much background research on the Nexus phone we acquired for nfc hardware testing. I looked to see 
+For this week, the first task [Nexus Huawei Phone - Research](https://github.com/ecrawford-0/Capstone/issues/73) I tried to gather as much background research on the Nexus phone we acquired for nfc hardware testing. I also found that our Nexus phone had a password, so we wiped it [Wipe phone and setup for nfc testing](https://github.com/ecrawford-0/Capstone/issues/80). I also installed the nfc tools to the phone.
+
 ### Issues encountered and how you addressed them
+Since this first week was mostly research, I didn't run into too many big issues. The only thing was there didn't seem to be too much information on specifics about the phone's nfc capabilities. 
 
 ### Skills acquired or strengthened and lessons learned
 
+I learned more about disassembling a phone and how difficult it will be.
+
 ### Thoughts/ideas that may impact the next week of work on your Capstone
+I was thinking that since we will have a very low chance of successfully disassembling the phone in a way that we could put it back together, the actual disassembly should probably happen last.
+
+
 ***
 ## Week 7
 
