@@ -78,6 +78,7 @@
 * Thoughts/ideas that may impact the next week of work on your Capstone
   * We are allowed to return the phone in any condition, which allows us to take apart the phone and test the NFC chip
 
+## Sprint 3
 ### Week 8 : 3/6-3/12
 * Summary of accomplishments, tasks worked on, tasks completed 
   * Creating the Sprint 3 landing page and associated tasks
