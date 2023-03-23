@@ -14,10 +14,24 @@ The purpose of this sprint is focused on learning about the nfc hardware inside 
 
 ## Discrete Tasks 
 
+- [ ] [Nexus Huawei Phone - Research](https://github.com/ecrawford-0/Capstone/issues/73)
+- [ ] [Nexus Huawei Phone - Usage](https://github.com/ecrawford-0/Capstone/issues/74)
+- [ ] [Nexus Huawei Phone - Dismantle](https://github.com/ecrawford-0/Capstone/issues/77)
+- [ ] [Nexus Huawei Phone - Hardware](https://github.com/ecrawford-0/Capstone/issues/78)
+- [ ] [Nexus Huawei Phone - Reassemble](https://github.com/ecrawford-0/Capstone/issues/79)
+- [x] [Wipe phone and setup for nfc testing](https://github.com/ecrawford-0/Capstone/issues/80)
+
+
+### Abandoned Tasks 
+- [Phone Overclocking - Research](https://github.com/ecrawford-0/Capstone/issues/75)
+- [Phone Overclocking - Implementation](https://github.com/ecrawford-0/Capstone/issues/76)
+
 [Project Board Link](https://github.com/users/ecrawford-0/projects/8)
 
-_The most up-to-date list of the tasks are located [here](https://github.com/users/ecrawford-0/projects/8/views/1) under the sprint 2 column of our kanban board. Discrete tasks are located at the bottom and are in a section separated by a card called "ℹ ======= Discrete Tasks ======= ℹ". Each task will have a label called "Technical task"._  
+_Tasks are subject to change, the list here was last updated on 3/23/23. The most up-to-date list of the tasks are located [here](https://github.com/users/ecrawford-0/projects/8/views/1) under the sprint 2 column of our kanban board. Discrete tasks are located at the bottom and are in a section separated by a card called "ℹ ======= Discrete Tasks ======= ℹ". Each task will have a label called "Technical task"._  
+
 ## Tasks completed 
+
 ## Outcomes
 
 ## Links to Weekly Reflections 
