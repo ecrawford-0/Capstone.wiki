@@ -3,6 +3,8 @@ This Spring I've been focusing on the interaction between the Nexus 6P, NFC, and
 Below are some interesting discoveries I've found while testing functionality.
 
 ### Cash App Card
+**Data Analysis**
+
 One of the first things I did was analyze my Cash App Card using an app on the Nexus 6P titled "NFC TagInfo". This application is geared towards education of NFC technology and expands upon the information Flipper Zero provides us with.
 
 This screenshot shows that the Cash App Card sends out a URI upon taping a reader. This is likely used by the vendor to complete the transaction with Cash App via some proprietary GUI. 
@@ -12,6 +14,8 @@ This screenshot shows that the Cash App Card sends out a URI upon taping a reade
 NDEF stands for "NFC Data Exchange Format". It is a standardized format for storing and exchanging data using NFC technology.
 Read more: https://developer.android.com/guide/topics/connectivity/nfc/nfc#Ndef
 
+**Clone Test**
+
 Using the NFC Tools application, I duplicate my Cash App Card onto a blank NFC card and tried to make a purchase at a vending machine. As with Emily's experiments with this last Sprint, the Vending machine did not accept it. What I found interesting, however, is that it almost seemed to work. The reader displayed "Welcome" followed  "One Moment... Authorizing" then "Please Re-Rap and hold". This suggests that the vender received the NDEF payload but could not authorize the transaction. 
 
 ![signal-2023-03-22-181824](https://user-images.githubusercontent.com/59936853/227051176-2fa416fb-263c-4732-8027-52c1f866ea08.jpeg)
@@ -20,8 +24,20 @@ Analyzing the Duplicated card with Flipper Zero showed UID, ATQA, SAK, and raw N
 
 ATQA stands for "Answer to Request (Type A)" and refers to a value that is transmitted by an NFC tag in response to a request from an NFC reader. SAK stands for "Select Acknowledge (Type A) or Answer to Select (Type B) Known" and refers to a value that is transmitted by an NFC tag in response to a SELECT command from an NFC reader.
 
-Analyzing the Cash App Card with Flipper Zero displays the Card Number and Expiration Date. This suggests that either NFCTools is incapable of copying bank cards or built in security with NFC prevents certain data from being copied. 
+Analyzing the Cash App Card with Flipper Zero displays the Card Number and Expiration Date. This suggests that either NFCTools is incapable of copying bank cards or built in security with NFC prevents certain data from being copied. One interesting find however, is that the Duplicated Card will open cash app when in close proximity to a phone with the app installed. This must be what the NDEF payload is for. 
 
-One interesting find however, is that the Duplicated Card will open cash app when in close proximity to a phone with the app installed. This must be what the NDEF payload is for. 
+**Further Analysis and Conclusions**
+
+After taking a deeper look into the Duplicated Card with the NFC TagInfo app, at the very end of the dataset the following information was discovered:
+
+![signal-2023-03-25-150902_003](https://user-images.githubusercontent.com/59936853/227737229-ed4563d5-cbc2-434b-85ad-aa3ac9695dbf.jpeg)
+
+After doing some research and educated guesses, it appears the "LOCK2-LOCK4" may refer to what data can be locked with "CHK" referring to "Checksum". NFC data can be made password locked and read-only to avoid reprogramming. The following data lines are likely how the NFC data is locked/unlocked. Notice the text at the bottom that interprets the dataset as being "write-protected" and "password-protected".
+
+This dataset is nowhere to be seen on the Real Cash Card. This might be a security feature with that card that either hides that data or the additional context allows the TagInfo app to display the information in a more human-readable way. 
+
+It's likely that the reason that the vender transaction cannot be completed with the Duplicated Card due to the password protection. Whatever data is responsible for authenticating a transaction is likely what is being password-protected. TagInfo is able to copy the locked data but the Duplicate has no way of unlocking this data during the transaction. This is why the transaction is able to be initiated but cannot authenticate. 
+
+
 
 
