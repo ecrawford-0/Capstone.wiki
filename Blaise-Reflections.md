@@ -79,7 +79,7 @@
   * We are allowed to return the phone in any condition, which allows us to take apart the phone and test the NFC chip
 
 ## Sprint 3
-### Week 8 : 3/6-3/12
+### Week 8 : 3/13-3/19
 * Summary of accomplishments, tasks worked on, tasks completed 
   * Creating the Sprint 3 landing page and associated tasks
   * Researched Phone Overclocking and the Nexus 6P
@@ -90,3 +90,13 @@
   * Overclocking a phone is not really a thing, but the Nexus opens up more opportunitys as a sandbox NFC enviornment 
 * Thoughts/ideas that may impact the next week of work on your Capstone
   * The NFCTools app on the Nexus phone opens up a lot more features to test NFC and is another lens to analyze the data under
+### Week 9 : 3/20-3/26
+* Summary of accomplishments, tasks worked on, tasks completed 
+  * Experimenting with NFC apps on Nexus 6P
+  * Documenting findings
+* Issues encountered and how you addressed them
+  * N/A
+* Skills acquired or strengthened and lessons learned
+  * My analytical and data interpretation skills have strengthened this week after having to interpret NFC tag data.
+* Thoughts/ideas that may impact the next week of work on your Capstone
+  * Seeing that certain data is locked behind passwords it may be safe to assume that NFC card cloning with cards that have locked data (such as a bank card) may not be possible, proving that they are secure.
