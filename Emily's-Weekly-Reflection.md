@@ -1,10 +1,13 @@
 ***
 ## Week 9
 ### Summary of accomplishments, tasks worked on, tasks completed
+For this week I focused working on the [Attempt logging nfc traffic on different devices](https://github.com/ecrawford-0/Capstone/issues/82) task and started the working on the [Analyze logcat data](https://github.com/ecrawford-0/Capstone/issues/83) task. I also closed out the [Nexus Huawei Phone - Research](https://github.com/ecrawford-0/Capstone/issues/73) task as I feel I was able to find all the relevant information about the phone since there does not seem to be too much more information that would be helpful for our purposes. I also found out from testing that when an nfc card is read by the nexus phone, it will just open the link and gives no prompt for the user to choose if they want to open the link.
 
 ### Issues encountered and how you addressed them
+I was encountering a fair amount of issues trying to find an effective way on how to log the android phone I tried a USB capture, but that didn't work, and then tried a wireshark wifi capture, however that also didn't work. I eventually found out that I could use adb commands which gave much more helpful information. 
 
 ### Skills acquired or strengthened and lessons learned
+I strengthened more troubleshooting skills since it felt like the tasks I worked on required it.
 
 ### Thoughts/ideas that may impact the next week of work on your Capstone
 
