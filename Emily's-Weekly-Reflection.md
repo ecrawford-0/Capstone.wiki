@@ -1,4 +1,16 @@
 ***
+## Week 9
+### Summary of accomplishments, tasks worked on, tasks completed
+
+### Issues encountered and how you addressed them
+
+### Skills acquired or strengthened and lessons learned
+
+### Thoughts/ideas that may impact the next week of work on your Capstone
+
+After discussing with advisor and capstone partner we pushed off dismantle til later since the android phone has proven itself much more helpful since there are many more nfc related apps on the google play store compared to the apple store. So everything related to disassembly and testing will happen Sprint 4.
+
+***
 ## Week 8
 
 ### Summary of accomplishments, tasks worked on, tasks completed
