@@ -2,6 +2,13 @@
 The Nexus 6P has access to a many NFC tools and applications. One application titled "NFC TagInfo" by nxp is geared towards education of NFC technology and expands upon the information that Flipper Zero provides us with. Another application used was "NFC Tools" by Wakedev, and allows for the reading and writing of NFC cards. This page documents the research and testing performed with the application and serves as a demonstration of the capabilities of Android NFC apps.
 
 ## Cash App Card Testing
+### Materials used
+- Nexus 6P android mobile device
+- Apps: NFC Taginfo, NFC Tools
+- Cash App Card
+- Blank NFC tags (NTAG215)
+- Flipper Zero
+
 ### Data Analysis
 
 One of the first things I did was analyze my Cash App Card using "NFC TagInfo".
