@@ -31,7 +31,7 @@ adb logcat -S
 
 Then get all logs with the following command. Note that there will be continuous output as the device will always be logging actions on the phone. 
 ```
-adb logcat 
+adb logcat -b radio
 ```
 ## Data and analysis 
 
@@ -64,3 +64,7 @@ In these screenshots it looks like it sends multiple commands to the nfc card an
 ## Conclusion
 
 From my experience trying to use logcat to analyze data it is extremely verbose which could be helpful for troubleshooting. One important thing was that no raw data seemed to be in a easily readable format. 
+
+## Additional resources 
+
+https://developer.android.com/studio/command-line/logcat
