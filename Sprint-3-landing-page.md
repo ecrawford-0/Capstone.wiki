@@ -48,6 +48,15 @@ Blaise's tasks were focused on testing NFC apps on the Android phone.
 **Associated Wiki Page**
 - [[NFC Taginfo App Testing]]
 
+***
+
+### Emily's Tasks
+
+**Associated Discrete task issue**
+- 
+**Associated Wiki Page**
+- 
+
 ## Outcomes
 
 ## Links to Weekly Reflections 
