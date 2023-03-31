@@ -1,11 +1,10 @@
-## Blaise's Research
-This Spring I've been focusing on the interaction between the Nexus 6P, NFC, and Flipper Zero.
-Below are some interesting discoveries I've found while testing functionality.
+## Overview
+The Nexus 6P has access to a many NFC tools and applications. One application titled "NFC TagInfo" is geared towards education of NFC technology and expands upon the information that Flipper Zero provides us with. This page documents the research and testing performed with the application and serves as a demonstration of the capabilities of Android NFC apps.
 
-### Cash App Card
+### Cash App Card Testing
 **Data Analysis**
 
-One of the first things I did was analyze my Cash App Card using an app on the Nexus 6P titled "NFC TagInfo". This application is geared towards education of NFC technology and expands upon the information Flipper Zero provides us with.
+One of the first things I did was analyze my Cash App Card using "NFC TagInfo".
 
 This screenshot shows that the Cash App Card sends out a URI upon taping a reader. This is likely used by the vendor to complete the transaction with Cash App via some proprietary GUI. 
 
