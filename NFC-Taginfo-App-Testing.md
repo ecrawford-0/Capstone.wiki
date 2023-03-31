@@ -1,8 +1,8 @@
-## Overview
+# Overview
 The Nexus 6P has access to a many NFC tools and applications. One application titled "NFC TagInfo" is geared towards education of NFC technology and expands upon the information that Flipper Zero provides us with. This page documents the research and testing performed with the application and serves as a demonstration of the capabilities of Android NFC apps.
 
-### Cash App Card Testing
-**Data Analysis**
+## Cash App Card Testing
+### Data Analysis
 
 One of the first things I did was analyze my Cash App Card using "NFC TagInfo".
 
@@ -13,7 +13,7 @@ This screenshot shows that the Cash App Card sends out a URI upon taping a reade
 NDEF stands for "NFC Data Exchange Format". It is a standardized format for storing and exchanging data using NFC technology.
 Read more: https://developer.android.com/guide/topics/connectivity/nfc/nfc#Ndef
 
-**Clone Test**
+### Clone Test
 
 Using the NFC Tools application, I duplicate my Cash App Card onto a blank NFC card and tried to make a purchase at a vending machine. As with Emily's experiments with this last Sprint, the Vending machine did not accept it. What I found interesting, however, is that it almost seemed to work. The reader displayed "Welcome" followed  "One Moment... Authorizing" then "Please Re-Rap and hold". This suggests that the vender received the NDEF payload but could not authorize the transaction. 
 
@@ -25,7 +25,7 @@ ATQA stands for "Answer to Request (Type A)" and refers to a value that is trans
 
 Analyzing the Cash App Card with Flipper Zero displays the Card Number and Expiration Date. This suggests that either NFCTools is incapable of copying bank cards or built in security with NFC prevents certain data from being copied. One interesting find however, is that the Duplicated Card will open cash app when in close proximity to a phone with the app installed. This must be what the NDEF payload is for. 
 
-**Further Analysis and Conclusions**
+### Further Analysis and Conclusions
 
 After taking a deeper look into the Duplicated Card with the NFC TagInfo app, at the very end of the dataset the following information was discovered:
 
