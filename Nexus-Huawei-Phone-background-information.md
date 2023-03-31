@@ -17,6 +17,10 @@ The following will include background information on the Huawei Nexus phone.
 | Battery type          |  Li-Po 3450 mAh, non-removable     |
 | Charging          | 15W wired      |
 
+## Other notable information
+When looking into this device, there were various sources that said that it was possible to turn off nfc in this device. This is important as when tapping a nfc card that will open a link, there is no input asking if the user wants to follow the link or not. So if it was not possible to turn off nfc on the phone it could be an even bigger security risk.
+
+
 ## Wiping device 
 
 We did not have the password for the device, so we completely wiped it following this video tutorial.
@@ -36,4 +40,9 @@ We did not have the password for the device, so we completely wiped it following
 From these two videos, it will be fairly difficult to take the phone apart. iFixit rated it a 2/10 in ease of repair and disassembly. The iFixit video used a high power suction device to separate the phone into two. However the other videos used a combination of knifes/other objects to pry the screen from the back. Two of the videos used some kind of heat gun, however we may have to use a hairdryer for a similar effect. 
 
 
+## References
 
+
+- https://www.ifixit.com/Teardown/Nexus+6P+Teardown/51660
+- https://www.gsmarena.com/huawei_nexus_6p-7588.php
+- https://devicehelp.optus.com.au/huawei/nexus-6p-android-6-0/internet-and-data/turn-nfc-on-or-of
