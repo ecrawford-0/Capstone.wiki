@@ -37,14 +37,27 @@ _Tasks are subject to change, the list here was last updated on 3/31/23. The mos
 For this Sprint only NFC was tested.
 
 ### Blaise's Tasks
-Blaise's tasks were focused on testing NFC apps on the Android phone.
+
+The first task I worked on was determining if the Nexus phone could be overclocked to extend the range of its NFC antenna. I found this to be something that is not generally done and impractical for this project. I made the descision to abanded this task.
+
+**Associated Discrete task issues**
+- [Phone Overclocking - Research](https://github.com/ecrawford-0/Capstone/issues/75)
+- [Phone Overclocking - Implementation](https://github.com/ecrawford-0/Capstone/issues/76)
+
+The next task I looked at was researching Andriod NFC apps and their capabilities to determine tests I could run.
 
 **Associated Discrete task issue**
 - [NFC - Misc Phone Testing](https://github.com/ecrawford-0/Capstone/issues/81)
+
+The next task I worked on was analyzing my Cash card and attempting to clone it.
+
 - [Clone Cash Card](https://github.com/ecrawford-0/Capstone/issues/85)
+
+The final task was comparing the cloned and original card to interpret and understand their differences. 
+
 - [Cash Card vs Clone Card Comparison](https://github.com/ecrawford-0/Capstone/issues/84)
 
-**Associated Wiki Page**
+**Associated Wiki Page for NFC App testing**
 - [[NFC Taginfo App Testing]]
 
 ***
@@ -92,7 +105,9 @@ The next task I tried to make sense and analyze the logs as the logcat output wa
 
 **Associated Wiki Page**
 - [Data analysis](https://github.com/ecrawford-0/Capstone/wiki/Additional-NFC-traffic-logging-on-Android-mobile-devices#data-and-analysis)
+
 ## Outcomes
+The main outcome from the sprint is that Andriod phones have a lot of NFC capabilities. The apps on the Google Play store can essentially turn a phone into a psuedo-Flipper Zero which in some cases is better than the Flipper. These devices can also  be logged with external software which provides an additional lens of self education on the topic. Though there is room for improvement with external logging because it as not as deep as it could have been. 
 
 ## Links to Weekly Reflections 
 
