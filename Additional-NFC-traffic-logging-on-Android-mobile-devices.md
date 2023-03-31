@@ -6,7 +6,7 @@ In more recent testing we found out that certain devices such as the ACR 122U ca
 
 - android mobile device 
 - computer/laptop with command line access  
-- Tag info 
+- [Tag info android application installed on mobile device](https://play.google.com/store/apps/details?id=com.nxp.taginfolite&hl=en_US&gl=US&pli=1)
 
 ## Prep 
 First the android phone had to be placed in developer mode and enable file sharing over usb. To put the device into developer mode `Settings` -> `System` -> `About phone` then click on the `Build number` until it says "you are a developer".
@@ -60,3 +60,7 @@ The following occurs when the nfc ard is wiped via TagWriter
 ![image](https://user-images.githubusercontent.com/61421800/227747673-a77b857e-3dcc-4045-ae97-ae1ad5efad27.png)
 
 In these screenshots it looks like it sends multiple commands to the nfc card and then the nfc card responds. It first sends the command `0x3002` and the card sends a unique response. Then it starts sending commands `0xA20X00000000` where X increments by one. The card responds with the value `0x0A`. Around the middle the app sends a different code, and the response is also more unique looking. It's possible that when it sent the unique command there was the actual data that I wrote to the card being sent into the command.
+
+## Conclusion
+
+From my experience trying to use logcat to analyze data it is extremely verbose which could be helpful for troubleshooting. One important thing was that no raw data seemed to be in a easily readable format. 
