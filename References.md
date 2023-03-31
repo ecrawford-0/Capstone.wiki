@@ -72,4 +72,13 @@ The following table includes references related to NFC and RFID.
 | 28       |  Demo on a NFC compromised POS          |
 ---
 
+## Sprint 2023 - Sprint 3 sources used 
+| Corresponding Source #  | Citation/notes |
+| --------- | -------------- |
+| 29        | _Device Guides_. optus, https://devicehelp.optus.com.au/. | 
+| 29        | information on how to turn off nfc| 
+| 30       | _Huawei Nexus 6P - Full Phone Specifications._ https://www.gsmarena.com/huawei_nexus_6p-7588.php. Accessed 31 Mar. 2023. | 
+| 30       |  Device specifications for the nexus phone         |
+| 31        | “Nexus 6P Teardown.” _IFixit_, 1 Sept. 2015, https://www.ifixit.com/Teardown/Nexus+6P+Teardown/51660. | 
+| 31       | information on how to take the nexus phone apart safely| 
 
