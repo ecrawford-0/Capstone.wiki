@@ -53,9 +53,9 @@ Blaise's tasks were focused on testing NFC apps on the Android phone.
 ### Emily's Tasks
 
 **Associated Discrete task issue**
-- 
+
 **Associated Wiki Page**
-- 
+
 
 ## Outcomes
 
