@@ -18,7 +18,10 @@ The purpose of this sprint is focused on learning about the nfc hardware inside 
 - [x] [Wipe phone and setup for nfc testing](https://github.com/ecrawford-0/Capstone/issues/80)
 - [x] [Attempt logging nfc traffic on different devices](https://github.com/ecrawford-0/Capstone/issues/82)
 - [ ] [Analyze logcat data](https://github.com/ecrawford-0/Capstone/issues/83)
-- [ ] [NFC - Misc Phone Testing](https://github.com/ecrawford-0/Capstone/issues/81)
+- [x] [NFC - Misc Phone Testing](https://github.com/ecrawford-0/Capstone/issues/81)
+- [x] [Clone Cash Card](https://github.com/ecrawford-0/Capstone/issues/85)
+- [x] [Cash Card vs Clone Card Comparison](https://github.com/ecrawford-0/Capstone/issues/84)
+
 ### Abandoned Tasks 
 - [Phone Overclocking - Research](https://github.com/ecrawford-0/Capstone/issues/75)
 - [Phone Overclocking - Implementation](https://github.com/ecrawford-0/Capstone/issues/76)
@@ -32,6 +35,18 @@ The purpose of this sprint is focused on learning about the nfc hardware inside 
 _Tasks are subject to change, the list here was last updated on 3/23/23. The most up-to-date list of the tasks are located [here](https://github.com/users/ecrawford-0/projects/8/views/1) under the sprint 2 column of our kanban board. Discrete tasks are located at the bottom and are in a section separated by a card called "ℹ ======= Discrete Tasks ======= ℹ". Each task will have a label called "Technical task"._  
 
 ## Tasks completed 
+For this Sprint only NFC was tested.
+
+### Blaise's Tasks
+Blaise's tasks were focused on testing NFC apps on the Android phone.
+
+**Associated Discrete task issue**
+- [NFC - Misc Phone Testing](https://github.com/ecrawford-0/Capstone/issues/81)
+- [Clone Cash Card](https://github.com/ecrawford-0/Capstone/issues/85)
+- [Cash Card vs Clone Card Comparison](https://github.com/ecrawford-0/Capstone/issues/84)
+
+**Associated Wiki Page**
+- [[NFC Taginfo App Testing]]
 
 ## Outcomes
 
