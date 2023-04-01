@@ -11,3 +11,5 @@ This page will serve as the landing page for all field testing performed for NFC
    - [Flipper Zero emulate bank card](https://github.com/ecrawford-0/Capstone/wiki/Flipper-Zero-emulate-bank-card)
    - [Malicious NFC proof of concept](https://github.com/ecrawford-0/Capstone/wiki/Malicious-NFC-proof-of-concept)
    - [NTAG 215 durability test](https://github.com/ecrawford-0/Capstone/wiki/NFC-card-durability-test)
+   - [[NFC Taginfo App Testing]]
+   - [[Additional NFC traffic logging on Android mobile devices]]
