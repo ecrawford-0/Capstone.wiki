@@ -31,7 +31,7 @@ adb logcat -S
 
 Then get all logs with the following command. Note that there will be continuous output as the device will always be logging actions on the phone. 
 ```
-adb logcat -b radio
+adb logcat
 ```
 ## Data and analysis 
 
