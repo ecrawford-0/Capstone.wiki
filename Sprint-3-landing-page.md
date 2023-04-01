@@ -109,6 +109,8 @@ The next task I tried to make sense and analyze the logs as the logcat output wa
 ## Outcomes
 The main outcome from the sprint is that Andriod phones have a lot of NFC capabilities. The apps on the Google Play store can essentially turn a phone into a psuedo-Flipper Zero which in some cases is better than the Flipper. These devices can also  be logged with external software which provides an additional lens of self education on the topic. Though there is room for improvement with external logging because it as not as deep as it could have been. 
 
+## [References](https://github.com/ecrawford-0/Capstone/wiki/References#sprint-2023---sprint-3-sources-used) 
+
 ## Links to Weekly Reflections 
 
 - [Blaise's Weekly Reflection](https://github.com/ecrawford-0/Capstone/wiki/Blaise-Reflections)
