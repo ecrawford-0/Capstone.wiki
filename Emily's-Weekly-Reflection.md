@@ -3,10 +3,13 @@
 ## Week 10
 
 ### Summary of accomplishments, tasks worked on, tasks completed
+This week was focused on wrapping up all tasks and recording the demo. I closed out some tasks that were still open including the [Attempt logging nfc traffic on different devices](https://github.com/ecrawford-0/Capstone/issues/82) and the [Analyze logcat data](https://github.com/ecrawford-0/Capstone/issues/83) task. The demo video was also recorded and uploaded.
 
 ### Issues encountered and how you addressed them
+There weren't too many issues encountered, I did notice that the logs from scanning a card with nfc tools app wasn't as verbose as when scanning with the Tag Info app. So I used the Tag Info app more for analysis.
 
 ### Skills acquired or strengthened and lessons learned
+I learned more about adb logcat and what kind logs are created when scanning an nfc card with different apps creates different types of logs.
 
 ### Thoughts/ideas that may impact the next week of work on your Capstone
 No new thoughts, I was thinking we would perform disassembly the first week unless we get the RFID keypad and RFID cabinet hardware before then.
