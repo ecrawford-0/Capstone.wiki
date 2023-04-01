@@ -1,4 +1,17 @@
 ***
+
+## Week 10
+
+### Summary of accomplishments, tasks worked on, tasks completed
+
+### Issues encountered and how you addressed them
+
+### Skills acquired or strengthened and lessons learned
+
+### Thoughts/ideas that may impact the next week of work on your Capstone
+No new thoughts, I was thinking we would perform disassembly the first week unless we get the RFID keypad and RFID cabinet hardware before then.
+
+***
 ## Week 9
 ### Summary of accomplishments, tasks worked on, tasks completed
 For this week I focused working on the [Attempt logging nfc traffic on different devices](https://github.com/ecrawford-0/Capstone/issues/82) task and started the working on the [Analyze logcat data](https://github.com/ecrawford-0/Capstone/issues/83) task. I also closed out the [Nexus Huawei Phone - Research](https://github.com/ecrawford-0/Capstone/issues/73) task as I feel I was able to find all the relevant information about the phone since there does not seem to be too much more information that would be helpful for our purposes. I also found out from testing that when an nfc card is read by the nexus phone, it will just open the link and gives no prompt for the user to choose if they want to open the link.
