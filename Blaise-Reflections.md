@@ -100,3 +100,14 @@
   * My analytical and data interpretation skills have strengthened this week after having to interpret NFC tag data.
 * Thoughts/ideas that may impact the next week of work on your Capstone
   * Seeing that certain data is locked behind passwords it may be safe to assume that NFC card cloning with cards that have locked data (such as a bank card) may not be possible, proving that they are secure.
+### Week 10 : 3/27-4/2
+* Summary of accomplishments, tasks worked on, tasks completed 
+  * Wrapping up lingering tasks
+  * Cleaning up wiki and documentation
+  * Creating Demo
+* Issues encountered and how you addressed them
+  * N/A
+* Skills acquired or strengthened and lessons learned
+  * N/A
+* Thoughts/ideas that may impact the next week of work on your Capstone
+  * With only a few weeks left, I want to make sure that we get everything we wanted to done and not take any new tasks that we can't finish in time.
