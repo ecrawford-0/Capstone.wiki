@@ -3,9 +3,13 @@ The following will document relevant information about sprint 4.
 
 ## Deliverable Statement
 
- 
-## Objectives
+ The purpose of this sprint will be testing out the security of rfid hardware and wrap up the project for the capstone presentations.
 
+## Objectives
+- Test the security of rfid hardware (rfid door lock, and cabinet lock)
+- Wrap up any loose end tasks 
+- Prepare for capstone presentation 
+- Prepare capstone so it can be handed off to next student(s)
 
 ## Discrete Tasks 
 
