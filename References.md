@@ -82,3 +82,4 @@ The following table includes references related to NFC and RFID.
 | 31        | “Nexus 6P Teardown.” _IFixit_, 1 Sept. 2015, https://www.ifixit.com/Teardown/Nexus+6P+Teardown/51660. | 
 | 31       | information on how to take the nexus phone apart safely| 
 
+## Sprint 2023 - Sprint 4 sources used 
