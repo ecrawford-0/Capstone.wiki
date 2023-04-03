@@ -1,0 +1,32 @@
+## Introduction
+The following will document relevant information about sprint 4.
+
+## Deliverable Statement
+
+ 
+## Objectives
+
+
+## Discrete Tasks 
+
+[Project Board Link](https://github.com/users/ecrawford-0/projects/8)
+
+_Tasks are subject to change, the list here was last updated on 3/31/23. The most up-to-date list of the tasks are located [here](https://github.com/users/ecrawford-0/projects/8/views/1) under the sprint 2 column of our kanban board. Discrete tasks are located at the bottom and are in a section separated by a card called "ℹ ======= Discrete Tasks ======= ℹ". Each task will have a label called "Technical task"._  
+
+## Tasks completed 
+For this Sprint only NFC was tested.
+
+### Blaise's Tasks
+
+***
+
+### Emily's Tasks
+
+## Outcomes
+
+## [References](https://github.com/ecrawford-0/Capstone/wiki/References#sprint-2023---sprint-4-sources-used) 
+
+## Links to Weekly Reflections 
+
+- [Blaise's Weekly Reflection](https://github.com/ecrawford-0/Capstone/wiki/Blaise-Reflections)
+- [Emily's Weekly Reflection](https://github.com/ecrawford-0/Capstone/wiki/Emily's-Weekly-Reflection)
