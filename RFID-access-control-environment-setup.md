@@ -1,6 +1,24 @@
 ## Introduction
 The following will document how we setup our environment for testing the RFID access controller
-## Materials USed
 
--
--
+## Materials Used
+- LEXI Ultimate Full Waterproof RFID Keypad
+- Cardboard Box
+- Duct Tape
+- Tekpower DC Power Supply
+- Scissor 
+
+## Setup Procedure
+1. Mark place for access controller on the box and cut a small hole for the wiring with the scissors.
+2. Feed wires through the hole and tape access controller to the box
+3. Configure access controller wiring: red and purple wires connect to positive, black and brown connect to negative. 
+4. Turn on power supply and set power to 12Vs
+5. Test functionality by entering default password: 7890, should light up green and hang for a moment 
+
+## Testing and Usage
+### Adding a new RFID tag
+To register a new card with access controller, enter following into the keypad: `*` `881122` `#` `1` then swipe the card
+
+### Removing an RFID tag
+To remove access with an RFID card, enter following into the keypad: `*` `881122` `#` `4` then swipe the card
+
