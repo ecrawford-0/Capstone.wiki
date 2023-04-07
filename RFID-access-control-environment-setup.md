@@ -22,10 +22,9 @@ The following will document how we setup our environment for testing the RFID ac
 ### General Information
 The LEXI access controller can store up-to 3000 users. New users can be registered by adding a EM-Micro RFID card. The approximate 125k RFID signal range is 2cm.
 
-### Adding a new RFID tag
+### User/Tag Registration
 To register a new card with access controller, enter following into the keypad: `*` `881122` `#` `1` then swipe the card
 
-### Removing an RFID tag
 To remove access with an RFID card, enter following into the keypad: `*` `881122` `#` `4` then swipe the card
 
 
