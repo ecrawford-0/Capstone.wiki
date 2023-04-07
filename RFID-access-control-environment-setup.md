@@ -36,6 +36,14 @@ The tag was then wrote to a blank RFID card using this information. Flipper show
 
 ![signal-2023-04-07-153043_003](https://user-images.githubusercontent.com/59936853/230667278-7a19d804-8768-4849-a8ee-9a8f9924d3e5.jpeg)
 
-The access controller allowed access with the cloned EM-Micro. 
+The access controller allowed access with the cloned EM-Micro. The flash of green shows that the tag was read followed by constant green light means that access was granted.
 
 ![signal-2023-04-07-153426](https://user-images.githubusercontent.com/59936853/230666845-e0d9430f-c0e2-48ae-81c9-9c0e2cf75836.gif)
+
+After unregistering the original tag, neither tag was able to be granted access. The flash of green shows that the tag was read  followed by flashing red light means that access was not granted.
+
+![signal-2023-04-07-154505](https://user-images.githubusercontent.com/59936853/230668466-37b33ba1-7892-418b-b56f-5b207e3187d6.gif)
+
+
+
+
