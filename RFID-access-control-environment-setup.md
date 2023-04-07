@@ -34,7 +34,7 @@ After registering an EM-Micro RFID tag with the access controller, Flipper Zero 
 
 The tag was then wrote to a blank RFID card using this information. Flipper shows that the two cards are identical to one another, with the card even being improperly identified as an EM-Micro. 
 
-![signal-2023-04-07-153426](https://user-images.githubusercontent.com/59936853/230667235-a81b6d06-b12d-4645-bc10-f28cb0c987f5.gif)
+![signal-2023-04-07-153043_003](https://user-images.githubusercontent.com/59936853/230667278-7a19d804-8768-4849-a8ee-9a8f9924d3e5.jpeg)
 
 The access controller allowed access with the cloned EM-Micro. 
 
