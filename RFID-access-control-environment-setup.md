@@ -27,4 +27,15 @@ To register a new card with access controller, enter following into the keypad: 
 
 To remove access with an RFID card, enter following into the keypad: `*` `881122` `#` `4` then swipe the card
 
+### Cloning
+After registering an EM-Micro RFID tag with the access controller, Flipper Zero was used to read the tag. 
 
+![signal-2023-04-07-153043_002](https://user-images.githubusercontent.com/59936853/230666460-fe4aaa7f-f172-47d5-b720-c6910ed77d3c.jpeg)
+
+The tag was then wrote to a blank RFID card using this information. Flipper shows that the two cards are identical to one another, with the card even being improperly identified as an EM-Micro. 
+
+![signal-2023-04-07-143424](https://user-images.githubusercontent.com/59936853/230666529-c267cccf-a386-43b1-a330-385878e8cb33.jpeg)
+
+The access controller allowed access with the cloned EM-Micro. 
+
+![signal-2023-04-07-153426](https://user-images.githubusercontent.com/59936853/230666845-e0d9430f-c0e2-48ae-81c9-9c0e2cf75836.gif)
