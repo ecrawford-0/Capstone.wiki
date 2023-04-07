@@ -44,6 +44,14 @@ After unregistering the original tag, neither tag was able to be granted access.
 
 ![signal-2023-04-07-154505](https://user-images.githubusercontent.com/59936853/230668466-37b33ba1-7892-418b-b56f-5b207e3187d6.gif)
 
+### Manual UID Addition/Bruteforce
+New RFID cards can be saved and emulated with Flipper Zero without reading a physical card. For this test, a EM-Micro was added with the UID for the RFID_AC_01 tag that is registered with the access controller. 
+
+![signal-2023-04-07-163254](https://user-images.githubusercontent.com/59936853/230675875-9bdae945-233f-4abc-862c-f21c6689a590.jpeg)
+
+This card was then emulated and granted access.
 
 
+![signal-2023-04-07-163246](https://user-images.githubusercontent.com/59936853/230675933-b6ed60fe-b05e-4077-8116-86ed670b0cb5.gif)
 
+While this is not a bruteforce attack, this does suggest that one could be possible. The UID in this test was `54 00 37 98 33`. If a bruteforce was configured to randomly generate hex data following the `00 00 00 00 00` schema, its possible that eventually the threat actor could get the uid of `54 00 37 98 33` and gain access. 
