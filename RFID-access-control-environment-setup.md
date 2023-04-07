@@ -15,6 +15,9 @@ The following will document how we setup our environment for testing the RFID ac
 4. Turn on power supply and set power to 12Vs
 5. Test functionality by entering default password: 7890, should light up green and hang for a moment 
 
+![signal-2023-04-07-143424](https://user-images.githubusercontent.com/59936853/230660762-cb3a95ae-05e1-4499-a6c9-f6b225d0db17.jpeg)
+
+
 ## Testing and Usage
 ### Adding a new RFID tag
 To register a new card with access controller, enter following into the keypad: `*` `881122` `#` `1` then swipe the card
