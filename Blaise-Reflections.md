@@ -112,7 +112,7 @@
 * Thoughts/ideas that may impact the next week of work on your Capstone
   * With only a few weeks left, I want to make sure that we get everything we wanted to done and not take any new tasks that we can't finish in time.
 
-##Sprint 4
+## Sprint 4
 ### Week 11 : 4/3 - 4/9
 * Summary of accomplishments, tasks worked on, tasks completed 
   * Setup RFID AC Environment
