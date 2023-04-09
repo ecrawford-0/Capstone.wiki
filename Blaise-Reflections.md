@@ -122,6 +122,6 @@
 * Issues encountered and how you addressed them
   * I couldn't find any RFID bruteforce applications despite seeing videos of proof of concept, so instead I used the flipper's manual add feature as a poc
 * Skills acquired or strengthened and lessons learned
-  * 
+  * Being stonewalled by Security features are a finding and not a hinderance to the project
 * Thoughts/ideas that may impact the next week of work on your Capstone
-  * 
+  * The access controller may let off an odor in use, will keep this in  mind for the presentation and want to space out its usage
