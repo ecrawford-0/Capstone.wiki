@@ -111,3 +111,17 @@
   * N/A
 * Thoughts/ideas that may impact the next week of work on your Capstone
   * With only a few weeks left, I want to make sure that we get everything we wanted to done and not take any new tasks that we can't finish in time.
+
+##Sprint 4
+### Week 11 : 4/3 - 4/9
+* Summary of accomplishments, tasks worked on, tasks completed 
+  * Setup RFID AC Environment
+  * Performed a clone test
+  * Performed bruteforce related test
+  * Documented findings
+* Issues encountered and how you addressed them
+  * I couldn't find any RFID bruteforce applications despite seeing videos of proof of concept, so instead I used the flipper's manual add feature as a poc
+* Skills acquired or strengthened and lessons learned
+  * 
+* Thoughts/ideas that may impact the next week of work on your Capstone
+  * 
