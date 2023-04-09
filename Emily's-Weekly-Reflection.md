@@ -1,4 +1,20 @@
 ***
+## Week 11
+
+### Summary of accomplishments, tasks worked on, tasks completed
+For this week I tried to get the bulk of the technical testing work for the RFID cabinet. I completed the [Setup environment - RF cabinet lock](https://github.com/ecrawford-0/Capstone/issues/89) and [Create test(s) to perform on RF cabinet lock](https://github.com/ecrawford-0/Capstone/issues/91) tasks. I also performed and worked on the [Testing - RF cabinet lock](https://github.com/ecrawford-0/Capstone/issues/93), [RF cabinet - Compare and Contrast test](https://github.com/ecrawford-0/Capstone/issues/97), [RF cabinet - clone master/guest keys test](https://github.com/ecrawford-0/Capstone/issues/98), and [RF cabinet - registering 2 cards with the same uid](https://github.com/ecrawford-0/Capstone/issues/99) tasks I only need to formally write up findings.
+
+ 
+### Issues encountered and how you addressed them
+
+There was a small issue when I was trying to get the lock to stick to inside of by cabinet it kept falling off, we fixed this by screwing it into the box and it the lock hasn't fallen again.  
+
+### Skills acquired or strengthened and lessons learned
+This RFID cabinet lock is much less secure than other devices we tested. 
+
+### Thoughts/ideas that may impact the next week of work on your Capstone
+I was planning of trying to get all the technical tasks done during this week so we have enough time to prepare for the symposium. 
+***
 
 ## Week 10
 
