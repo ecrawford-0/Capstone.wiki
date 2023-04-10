@@ -66,8 +66,7 @@ The goal of this test will be to see if its possible to clone a guest key withou
 
 ### Results 
 
-After cloning the guest card to the magic card which in this test was NFC-magic, it proved it was possible to successfully clone the guest card and gain access to the cabinet. The following gif demonstrates this  
-
+After cloning the guest card to the magic card which in this test was NFC-magic, it proved it was possible to successfully clone the guest card and gain access to the cabinet. 
 
 ## Master key clone test
 
