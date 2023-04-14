@@ -68,10 +68,26 @@ The final task was to test if the AC controller could be bruteforce. Due to a la
 
 ### Emily's Tasks
 
-The first task I worked on was setting up the RF cabinet lock up first and mounted it to the inside of the of a box that could be used as a cabinet. 
+The first task I worked on was setting up the RF cabinet lock up first and mounted it to the inside of the of a box that could be used as a cabinet. I also confirmed how to pair a master card and guest cards to the lock.
 
 **Associated Discrete task issue**
-**Associate wiki page**
+- [Setup environment - RF cabinet lock](https://github.com/ecrawford-0/Capstone/issues/89)
+
+**Associated wiki page**
+
+
+
+**Associated Discrete task issue**
+
+**Associated wiki page**
+
+
+
+
+
+**Associated Discrete task issue**
+
+**Associated wiki page**
 
 
 The next task I worked on was creating and brainstorming tests I could perform on the cabinet.
