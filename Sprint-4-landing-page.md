@@ -18,9 +18,16 @@ The following will document relevant information about sprint 4.
 - [x] [Create test(s) to perform on RF cabinet lock](https://github.com/ecrawford-0/Capstone/issues/91)
 - [x] [Testing - RF access controller](https://github.com/ecrawford-0/Capstone/issues/92)
 - [x] [Testing - RF cabinet lock](https://github.com/ecrawford-0/Capstone/issues/93)
+- [x] [RFID AC - Cloning](https://github.com/ecrawford-0/Capstone/issues/94)
+- [x] [RFDI AC - Bruteforce](https://github.com/ecrawford-0/Capstone/issues/96)
+- [x] [RFID AC - Signal Strength](https://github.com/ecrawford-0/Capstone/issues/95)
+- [x] [RF cabinet - Compare and Contrast test](https://github.com/ecrawford-0/Capstone/issues/97)
+- [x] [RF cabinet - clone master/guest keys test](https://github.com/ecrawford-0/Capstone/issues/98)
+- [x] [RF cabinet - registering 2 cards with the same uid](https://github.com/ecrawford-0/Capstone/issues/99)
+- [ ] [Capstone hand-off](https://github.com/ecrawford-0/Capstone/issues/100)
 [Project Board Link](https://github.com/users/ecrawford-0/projects/8)
 
-_Tasks are subject to change, the list here was last updated on 4/4/23. The most up-to-date list of the tasks are located [here](https://github.com/users/ecrawford-0/projects/8/views/1) under the sprint 4 column of our kanban board. Discrete tasks are located at the bottom and are in a section separated by a card called "ℹ ======= Discrete Tasks ======= ℹ". Each task will have a label called "Technical task"._  
+_Tasks are subject to change, the list here was last updated on 4/14/23. The most up-to-date list of the tasks are located [here](https://github.com/users/ecrawford-0/projects/8/views/1) under the sprint 4 column of our kanban board. Discrete tasks are located at the bottom and are in a section separated by a card called "ℹ ======= Discrete Tasks ======= ℹ". Each task will have a label called "Technical task"._  
 
 ## Tasks completed 
 For this Sprint it was focused on RFID hardware. 
