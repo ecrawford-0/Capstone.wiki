@@ -75,28 +75,24 @@ The first task I worked on was setting up the RF cabinet lock up first and mount
 
 **Associated wiki page**
 
+- [RFID cabinet environment setup](https://github.com/ecrawford-0/Capstone/wiki/RFID-cabinet-environment-setup)
 
+The next task I worked on was creating and brainstorming tests I could perform on the cabinet. I created steps I could follow for each test. The tests I created were Comparing and Contrasting what the master key vs the guest keys looked like, attempting to clone the guest/master key and see what happens, and finally trying to register two cards with the same uid. 
 
-**Associated Discrete task issue**
+**Associated Discrete task issues**
+- [Create test(s) to perform on RF cabinet lock](https://github.com/ecrawford-0/Capstone/issues/91)
+- [Testing - RF cabinet lock](https://github.com/ecrawford-0/Capstone/issues/93)
+- [RF cabinet - Compare and Contrast test](https://github.com/ecrawford-0/Capstone/issues/97)
+- [RF cabinet - clone master/guest keys test](https://github.com/ecrawford-0/Capstone/issues/98)
+- [RF cabinet - registering 2 cards with the same uid](https://github.com/ecrawford-0/Capstone/issues/99)
 
 **Associated wiki page**
-
-
-
-
-
-**Associated Discrete task issue**
-
-**Associated wiki page**
-
-
-The next task I worked on was creating and brainstorming tests I could perform on the cabinet.
-
-The next tasks I worked on all revolved around testing different scenarios.
+- [RFID cabinet lock testing](https://github.com/ecrawford-0/Capstone/wiki/RFID-cabinet-lock-testing)
 
 
 
 ## Outcomes
+The outcome of this sprint was successful. We were able to find some possible vulnerabilities in the RF access controller and RF cabinet lock. We also finished the overall capstone project in a place we are satisfied with. 
 
 ## [References](https://github.com/ecrawford-0/Capstone/wiki/References#sprint-2023---sprint-4-sources-used) 
 
