@@ -68,6 +68,18 @@ The final task was to test if the AC controller could be bruteforce. Due to a la
 
 ### Emily's Tasks
 
+The first task I worked on was setting up the RF cabinet lock up first and mounted it to the inside of the of a box that could be used as a cabinet. 
+
+**Associated Discrete task issue**
+**Associate wiki page**
+
+
+The next task I worked on was creating and brainstorming tests I could perform on the cabinet.
+
+The next tasks I worked on all revolved around testing different scenarios.
+
+
+
 ## Outcomes
 
 ## [References](https://github.com/ecrawford-0/Capstone/wiki/References#sprint-2023---sprint-4-sources-used) 
