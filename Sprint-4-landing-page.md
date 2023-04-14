@@ -12,12 +12,12 @@ The following will document relevant information about sprint 4.
 - Prepare capstone so it can be handed off to next student(s)
 
 ## Discrete Tasks 
-- [ ] [Setup environment - RF access controller](https://github.com/ecrawford-0/Capstone/issues/88)
-- [ ] [Setup environment - RF cabinet lock](https://github.com/ecrawford-0/Capstone/issues/89)
-- [ ] [Create test(s) to perform on RF access controller](https://github.com/ecrawford-0/Capstone/issues/90)
-- [ ] [Create test(s) to perform on RF cabinet lock](https://github.com/ecrawford-0/Capstone/issues/91)
-- [ ] [Testing - RF access controller](https://github.com/ecrawford-0/Capstone/issues/92)
-- [ ] [Testing - RF cabinet lock](https://github.com/ecrawford-0/Capstone/issues/93)
+- [x] [Setup environment - RF access controller](https://github.com/ecrawford-0/Capstone/issues/88)
+- [x] [Setup environment - RF cabinet lock](https://github.com/ecrawford-0/Capstone/issues/89)
+- [x] [Create test(s) to perform on RF access controller](https://github.com/ecrawford-0/Capstone/issues/90)
+- [x] [Create test(s) to perform on RF cabinet lock](https://github.com/ecrawford-0/Capstone/issues/91)
+- [x] [Testing - RF access controller](https://github.com/ecrawford-0/Capstone/issues/92)
+- [x] [Testing - RF cabinet lock](https://github.com/ecrawford-0/Capstone/issues/93)
 [Project Board Link](https://github.com/users/ecrawford-0/projects/8)
 
 _Tasks are subject to change, the list here was last updated on 4/4/23. The most up-to-date list of the tasks are located [here](https://github.com/users/ecrawford-0/projects/8/views/1) under the sprint 4 column of our kanban board. Discrete tasks are located at the bottom and are in a section separated by a card called "ℹ ======= Discrete Tasks ======= ℹ". Each task will have a label called "Technical task"._  
@@ -26,6 +26,43 @@ _Tasks are subject to change, the list here was last updated on 4/4/23. The most
 For this Sprint it was focused on RFID hardware. 
 
 ### Blaise's Tasks
+My first task was to setup and configure the RFID Access Controller environment. This setup required a power supply unit and some electrical engineer to configure the access controller. These steps are documented in the associated wiki page. 
+
+**Associated Discrete task issue**
+- [Setup environment - RF access controller](https://github.com/ecrawford-0/Capstone/issues/88)
+
+**Associated wiki page**
+- [RFID Access Controller Setup](https://github.com/ecrawford-0/Capstone/wiki/RFID-access-control-environment#setup-procedure)
+
+My next task was to create tests to perform on the RFID AC environment. The tests I came up with were testing the signal strength of the AC, cloning a registered RFID tag, and bruteforcing the AC.
+
+**Associated Discrete task issue**
+- [Create test(s) to perform on RF access controller](https://github.com/ecrawford-0/Capstone/issues/90)
+
+Next, I did a simple signal strength test to determine if it could be exploited. It was relatively short range, so I could not use this to my advantage.
+
+**Associated Discrete task issue**
+- [RFID AC - Signal Strength](https://github.com/ecrawford-0/Capstone/issues/95) 
+
+**Associate wiki page**
+- [RFID Access Controller - General Information](https://github.com/ecrawford-0/Capstone/wiki/RFID-access-control-environment#general-information)
+
+Next, I performed a test to see if I could clone the registered RFID tag and then gain access to the system. This would show that the AC is vulnerable to cloning attacks.
+
+**Associated Discrete task issue**
+- [RFID AC - Cloning](https://github.com/ecrawford-0/Capstone/issues/94) 
+
+**Associate wiki page**
+- [RFID Access Controller - Cloning Test](https://github.com/ecrawford-0/Capstone/wiki/RFID-access-control-environment#cloning)
+
+The final task was to test if the AC controller could be bruteforce. Due to a lack of time and brutefoce scripting knowledge, I instead created a proof of concept by generating a virtual RFID card on the Flipper Zero with the same UID as the registered tag.
+
+**Associated Discrete task issue**
+- [RFID AC - Bruteforce](https://github.com/ecrawford-0/Capstone/issues/96)
+
+**Associate wiki page**
+
+- [RFID Access Controller - Bruteforce Test](https://github.com/ecrawford-0/Capstone/wiki/RFID-access-control-environment#manual-uid-additionbruteforce)
 
 ***
 
