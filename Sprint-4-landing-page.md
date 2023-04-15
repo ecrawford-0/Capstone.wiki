@@ -9,7 +9,6 @@ The following will document relevant information about sprint 4.
 - Test the security of rfid hardware (rfid door lock, and cabinet lock)
 - Wrap up any loose end tasks 
 - Prepare for capstone presentation 
-- Prepare capstone so it can be handed off to next student(s)
 
 ## Discrete Tasks 
 - [x] [Setup environment - RF access controller](https://github.com/ecrawford-0/Capstone/issues/88)
