@@ -26,6 +26,10 @@ A few minutes after attaching our lock to the cabinet, the lock started to fall 
 ![image](https://user-images.githubusercontent.com/61421800/229952864-b3169fe3-208b-49ce-a18a-940ede5c9c0f.png)
 
 
+We eventually found that it was possible to attach the lock with screws and they have stayed in place 
+
+![image](https://user-images.githubusercontent.com/61421800/232230234-ee660c28-f7e0-4a04-a2c0-340b4e4ebdb1.png)
+
 ## Registering the master key and adding guest keys 
 To use the lock it needs to be paired with a nfc card to open and use. 
 
