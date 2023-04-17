@@ -83,3 +83,5 @@ The following table includes references related to NFC and RFID.
 | 31       | information on how to take the nexus phone apart safely| 
 
 ## Sprint 2023 - Sprint 4 sources used 
+
+none used
