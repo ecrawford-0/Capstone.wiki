@@ -1,4 +1,17 @@
 ***
+## Week 12
+
+### Summary of accomplishments, tasks worked on, tasks completed
+For this week I did my write up for the results, I also recorded the demo video. I also worked with Blaise on preparing for the symposium. I worked together to design the poster for the symposium.
+### Issues encountered and how you addressed them
+No issues were encountered, work mostly revolved around preparing for the symposium.
+
+### Skills acquired or strengthened and lessons learned
+I learned how to use canva for designing the poster. 
+
+### Thoughts/ideas that may impact the next week of work on your Capstone
+None, at this point we're pretty much done.
+***
 ## Week 11
 
 ### Summary of accomplishments, tasks worked on, tasks completed
