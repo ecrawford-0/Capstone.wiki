@@ -125,3 +125,15 @@
   * Being stonewalled by Security features are a finding and not a hinderance to the project
 * Thoughts/ideas that may impact the next week of work on your Capstone
   * The access controller may let off an odor in use, will keep this in  mind for the presentation and want to space out its usage
+
+### Week 12 : 4/10 - 4/16
+* Summary of accomplishments, tasks worked on, tasks completed 
+  * Met with Joe
+  * Wraped up documentation
+  * Created a poster for presentation
+* Issues encountered and how you addressed them
+  * N/A
+* Skills acquired or strengthened and lessons learned
+  * Graphic design improvement
+* Thoughts/ideas that may impact the next week of work on your Capstone
+  * We need power and space ⚡
