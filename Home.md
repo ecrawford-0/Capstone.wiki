@@ -2,16 +2,13 @@
 **A Champlain College Capstone by Blaise Notter and Emily Crawford**
 
 Our mission is to determine the security and associated risks of using Near Field Communication in daily life. This technology is widely used in today's world for many purposes. Our goal for the end of the Fall 2022 Semester is to finish basic testing and be prepared for attacking next semester.
-## 📁 Admin 📁
 
-### Spring 2023 Sprints
-- [Kanban Project Board](https://github.com/users/ecrawford-0/projects/8/views/1)
-   - [Blaise's Weekly Reflections](https://github.com/ecrawford-0/Capstone/wiki/Blaise-Reflections)
-   - [Emily's Weekly Reflections](https://github.com/ecrawford-0/Capstone/wiki/Emily's-Weekly-Reflection)
-- [[Sprint 1 landing page]]
-- [[Sprint 2 landing page]]
-- [[Sprint 3 landing page]]
-- [[Sprint 4 landing page]]
+### 🔎 Field Testing 🔎 
+- [Methodology and Procedures](https://github.com/ecrawford-0/Capstone/wiki/Methodology-and-Procedures)
+- [[Flipper Zero]]
+- [[NFC tests landing page]]
+- [[RFID tests landing page]]
+
 
 ### Fall 2022 work 
 - [Kanban Project Board](https://github.com/users/ecrawford-0/projects/1)
@@ -35,11 +32,19 @@ The following topics are broken down by whether a page was on planning, research
 - [[Attack Research]]
 - [ References ](https://github.com/ecrawford-0/Capstone/wiki/References)
 
-### 🔎 Field Testing 🔎 
-- [Methodology and Procedures](https://github.com/ecrawford-0/Capstone/wiki/Methodology-and-Procedures)
-- [[Flipper Zero]]
-- [[NFC tests landing page]]
-- [[RFID tests landing page]]
+
+
+## 📁 Admin 📁
+
+### Spring 2023 Sprints
+- [Kanban Project Board](https://github.com/users/ecrawford-0/projects/8/views/1)
+   - [Blaise's Weekly Reflections](https://github.com/ecrawford-0/Capstone/wiki/Blaise-Reflections)
+   - [Emily's Weekly Reflections](https://github.com/ecrawford-0/Capstone/wiki/Emily's-Weekly-Reflection)
+- [[Sprint 1 landing page]]
+- [[Sprint 2 landing page]]
+- [[Sprint 3 landing page]]
+- [[Sprint 4 landing page]]
+
 
  
 
