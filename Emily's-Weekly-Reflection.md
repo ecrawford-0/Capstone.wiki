@@ -1,3 +1,12 @@
+## Week 13
+### Summary of accomplishments, tasks worked on, tasks completed
+This week was focused on preparation for the symposium. On Saturday I presented at the symposium. 
+### Issues encountered and how you addressed them
+No issues encountered. 
+### Skills acquired or strengthened and lessons learned
+I strengthened public speaking as I presented my capstone at the symposium this weekend. 
+### Thoughts/ideas that may impact the next week of work on your Capstone
+None the capstone is finished. 
 ***
 ## Week 12
 
