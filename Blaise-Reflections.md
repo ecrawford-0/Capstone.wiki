@@ -137,3 +137,14 @@
   * Graphic design improvement
 * Thoughts/ideas that may impact the next week of work on your Capstone
   * We need power and space ⚡
+
+### Week 13 : 4/11 - 4/23
+* Summary of accomplishments, tasks worked on, tasks completed 
+  * Planned for Capstone
+  * Presented Capstone
+* Issues encountered and how you addressed them
+  * I was very thirsty and losing my voice during the presentation. I address this by having Emily do more talking and had a friend get me a lemonade from the refreshment table.
+* Skills acquired or strengthened and lessons learned
+  * Hydration is important when giving talks.
+* Thoughts/ideas that may impact the next week of work on your Capstone
+  * Next week of capstone?? 🥴
